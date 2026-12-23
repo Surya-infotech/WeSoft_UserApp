@@ -707,8 +707,8 @@ const SignIn = () => {
                             >
                                 <LinearGradient
                                     colors={actionDisabled
-                                        ? ['#C4D7BD', '#B5CEAB']
-                                        : [theme.colors.gradientPrimaryStart || '#8AB17D', theme.colors.gradientPrimaryEnd || '#6F9A61']
+                                        ? ['#C8B6FF', '#B7A1F7']
+                                        : [theme.colors.gradientPrimaryStart || '#6200EA', theme.colors.gradientPrimaryEnd || '#4B00B5']
                                     }
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 1 }}
@@ -757,7 +757,7 @@ const SignIn = () => {
                                     >
                                         <View style={styles.demoUserLeft}>
                                             <LinearGradient
-                                                colors={isDemoFilled ? ['#4A7C3B', '#3E6931'] : ['#EBF3E8', '#DFEDE4']}
+                                                colors={isDemoFilled ? ['#6200EA', '#4B00B5'] : ['#EDE5FF', '#E2D4FF']}
                                                 start={{ x: 0, y: 0 }}
                                                 end={{ x: 1, y: 1 }}
                                                 style={styles.demoUserIconBadge}
@@ -765,7 +765,7 @@ const SignIn = () => {
                                                 <Feather
                                                     name="user"
                                                     size={18}
-                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4A7C3B')}
+                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4B00B5')}
                                                 />
                                             </LinearGradient>
                                             <View style={styles.demoUserDetails}>
@@ -789,13 +789,13 @@ const SignIn = () => {
                                             {demoLoading ? (
                                                 <ActivityIndicator
                                                     size="small"
-                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4A7C3B')}
+                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4B00B5')}
                                                 />
                                             ) : (
                                                 <Feather
                                                     name={isDemoFilled ? "check" : "arrow-right"}
                                                     size={14}
-                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4A7C3B')}
+                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4B00B5')}
                                                 />
                                             )}
                                         </View>
@@ -1220,16 +1220,16 @@ const styles = StyleSheet.create({
         paddingVertical: 12,
         paddingHorizontal: 14,
         borderWidth: 1.5,
-        borderColor: '#E2ECE0',
-        shadowColor: '#1F2D1D',
+        borderColor: '#E2E4EB',
+        shadowColor: '#100B29',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.04,
         shadowRadius: 6,
         elevation: 1,
     },
     demoUserCardActive: {
-        backgroundColor: '#F0F7ED',
-        borderColor: theme.colors.primaryDark || '#4A7C3B',
+        backgroundColor: '#EDE5FF',
+        borderColor: theme.colors.primaryDark || '#4B00B5',
         shadowOpacity: 0.1,
         elevation: 2,
     },
@@ -1258,30 +1258,30 @@ const styles = StyleSheet.create({
     demoUserTitle: {
         fontSize: 14,
         fontWeight: theme.fontWeights.bold,
-        color: '#1F2D1D',
+        color: '#100B29',
         fontFamily: theme.fontFamily.default,
         letterSpacing: -0.2,
     },
     demoBadgePill: {
         marginLeft: 8,
-        backgroundColor: '#E8F3E5',
+        backgroundColor: '#EDE5FF',
         paddingHorizontal: 7,
         paddingVertical: 2,
         borderRadius: 10,
         borderWidth: 1,
-        borderColor: '#D4E5D0',
+        borderColor: '#C8B6FF',
     },
     demoBadgePillText: {
         fontSize: 10,
         fontWeight: theme.fontWeights.bold,
-        color: theme.colors.primaryDark || '#3E6931',
+        color: theme.colors.primaryDark || '#4B00B5',
         fontFamily: theme.fontFamily.default,
         letterSpacing: 0.3,
         textTransform: 'uppercase',
     },
     demoUserSubtitle: {
         fontSize: 12,
-        color: theme.colors.textSecondary || '#5A6B56',
+        color: theme.colors.textSecondary || '#696477',
         fontFamily: theme.fontFamily.default,
         marginTop: 1,
     },
@@ -1289,12 +1289,12 @@ const styles = StyleSheet.create({
         width: 28,
         height: 28,
         borderRadius: 14,
-        backgroundColor: '#EBF3E8',
+        backgroundColor: '#EDE5FF',
         justifyContent: 'center',
         alignItems: 'center',
     },
     demoUserArrowCircleActive: {
-        backgroundColor: theme.colors.primaryDark || '#4A7C3B',
+        backgroundColor: theme.colors.primaryDark || '#4B00B5',
     },
 });
 

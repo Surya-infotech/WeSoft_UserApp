@@ -829,7 +829,7 @@ const HomeScreen = () => {
                 <MaterialIcons
                   name="keyboard-arrow-down"
                   size={20}
-                  color={theme.colors.primaryDark || "#3D5A3C"}
+                  color={theme.colors.primaryDark || "#4B00B5"}
                 />
               </View>
             </View>
