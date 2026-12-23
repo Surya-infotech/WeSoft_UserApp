@@ -120,7 +120,7 @@ const CashbackWalletCheckoutSection = ({
                 <View style={styles.webBox}>
                     <View style={styles.webBoxHead}>
                         <View style={styles.webHeadLabel}>
-                            <MaterialIcons name="account-balance-wallet" size={18} color="#028802" />
+                            <MaterialIcons name="account-balance-wallet" size={18} color="#6200EA" />
                             <Text style={styles.webHeadTitle}>{getTranslation('cashback')}</Text>
                         </View>
                     </View>
@@ -187,7 +187,7 @@ const CashbackWalletCheckoutSection = ({
                             </View>
                             <Switch
                                 value={isChecked}
-                                trackColor={{ false: '#CBD5E1', true: '#A7F3D0' }}
+                                trackColor={{ false: '#CBD5E1', true: '#C8B6FF' }}
                                 thumbColor={isChecked ? theme.colors.success : '#F8FAFC'}
                                 onValueChange={(val) =>
                                     onUpdateWallet?.(val ? roundMoney(Math.min(availableWallet, afterGc)) : 0)
@@ -330,8 +330,8 @@ const styles = StyleSheet.create({
         paddingHorizontal: 10,
     },
     webAppliedItemActive: {
-        backgroundColor: '#F0FDF4',
-        borderColor: '#86EFAC',
+        backgroundColor: '#EDE5FF',
+        borderColor: '#A78BFA',
     },
     webToggleLabel: {
         flex: 1,
@@ -351,8 +351,8 @@ const styles = StyleSheet.create({
         justifyContent: 'center',
     },
     webCheckboxChecked: {
-        borderColor: '#028802',
-        backgroundColor: '#028802',
+        borderColor: '#6200EA',
+        backgroundColor: '#6200EA',
     },
     webToggleText: {
         flex: 1,
@@ -379,7 +379,7 @@ const styles = StyleSheet.create({
         textAlign: 'left',
     },
     webAmountInputFocused: {
-        borderColor: '#028802',
+        borderColor: '#6200EA',
     },
 });
 

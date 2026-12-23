@@ -74,7 +74,7 @@ const buildInvoiceStyles = () => `
     padding: 16px 18px;
     border-radius: 10px;
     border: 1px solid #e2e8f0;
-    border-top: 4px solid #028802;
+    border-top: 4px solid #6200EA;
     background: #ffffff;
     margin-bottom: 14px;
   }
@@ -100,7 +100,7 @@ const buildInvoiceStyles = () => `
     margin: 0 0 3px 0;
     font-size: 18px;
     font-weight: 800;
-    color: #028802;
+    color: #6200EA;
     letter-spacing: 0.4px;
     text-transform: uppercase;
   }
@@ -171,7 +171,7 @@ const buildInvoiceStyles = () => `
     border-bottom: 1px solid #f1f5f9;
     font-size: 12px;
     font-weight: 800;
-    color: #028802;
+    color: #6200EA;
     text-transform: uppercase;
     letter-spacing: 0.4px;
   }
@@ -333,10 +333,10 @@ const buildInvoiceStyles = () => `
   .mem-sum-total {
     margin-top: 6px;
     padding-top: 8px;
-    border-top: 2px solid #028802;
+    border-top: 2px solid #6200EA;
     font-size: 14px;
     font-weight: 800;
-    color: #028802;
+    color: #6200EA;
   }
   .mem-footer {
     text-align: center;

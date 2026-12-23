@@ -845,7 +845,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
     const showMembershipRow = memberDiscountVal > 0;
     if (showMembershipRow) {
         pdfContent += `
-        <div class="summary-row" style="color: #028802; font-weight: 600;">
+        <div class="summary-row" style="color: #6200EA; font-weight: 600;">
             <span>${getTranslation("membership")}${memberCodeLabel}</span>
             <span>- ${formatPrice(memberDiscountVal)}</span>
         </div>`;

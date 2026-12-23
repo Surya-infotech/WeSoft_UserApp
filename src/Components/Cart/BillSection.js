@@ -108,11 +108,11 @@ const BillSection = ({
                 {showMembershipRow && (
                     <>
                         <View style={styles.chargeRow}>
-                            <Text style={[styles.chargeLabel, { color: '#028802', fontWeight: '700' }]}>
+                            <Text style={[styles.chargeLabel, { color: '#6200EA', fontWeight: '700' }]}>
                                 {getTranslation("membership")}
                                 {resolvedMembership?.memberCode ? ` (${resolvedMembership.memberCode})` : ''}
                             </Text>
-                            <Text style={[styles.chargeValue, { color: '#028802', fontWeight: '700' }]}>
+                            <Text style={[styles.chargeValue, { color: '#6200EA', fontWeight: '700' }]}>
                                 {`- ${formatPrice(resolvedMembershipDiscount)}`}
                             </Text>
                         </View>

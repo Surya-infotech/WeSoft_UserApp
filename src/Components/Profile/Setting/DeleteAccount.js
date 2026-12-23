@@ -353,11 +353,11 @@ const styles = StyleSheet.create({
     phoneInfoContainer: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#EDE5FF',
         padding: 14,
         borderRadius: 10,
         borderWidth: 1,
-        borderColor: '#DCFCE7',
+        borderColor: '#C8B6FF',
         marginBottom: 12,
     },
     phoneInfoText: {

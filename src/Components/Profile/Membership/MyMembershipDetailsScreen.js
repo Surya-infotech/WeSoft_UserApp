@@ -81,7 +81,7 @@ const MyMembershipDetailsScreen = () => {
     return (
       <SafeAreaView style={styles.container} edges={['bottom']}>
         <View style={styles.missingWrap}>
-          <MaterialIcons name="card-membership" size={44} color="#028802" />
+          <MaterialIcons name="card-membership" size={44} color="#6200EA" />
           <Text style={styles.missingText}>{getTranslation('nomembershipsmatchfilters')}</Text>
           <TouchableOpacity style={styles.missingBtn} onPress={() => navigation.goBack()} activeOpacity={0.85}>
             <Text style={styles.missingBtnText}>{getTranslation('goback')}</Text>
@@ -91,7 +91,7 @@ const MyMembershipDetailsScreen = () => {
     );
   }
 
-  const accent = resolvePlanAccent(m.accentColor || snap.badgeColor, '#028802');
+  const accent = resolvePlanAccent(m.accentColor || snap.badgeColor, '#6200EA');
   const statusColors = getMembershipStatusStyle(m.status);
   const benefits = snap.benefits || {};
   const isPaidPlan = snap.planType === 'paid' && Number(snap.price || 0) + Number(snap.signupFee || 0) > 0;
@@ -245,7 +245,7 @@ const MyMembershipDetailsScreen = () => {
                 </View>
               ) : (
                 <View style={styles.qrFallback}>
-                  <MaterialIcons name="qr-code-2" size={44} color="#028802" />
+                  <MaterialIcons name="qr-code-2" size={44} color="#6200EA" />
                 </View>
               )}
               <View style={styles.qrMetaCol}>
@@ -256,7 +256,7 @@ const MyMembershipDetailsScreen = () => {
                     onPress={() => handleShareCode(m.memberCode)}
                     activeOpacity={0.75}
                   >
-                    <MaterialIcons name="qr-code-2" size={14} color="#028802" />
+                    <MaterialIcons name="qr-code-2" size={14} color="#6200EA" />
                     <Text style={styles.memberCodeText}>{m.memberCode || '-'}</Text>
                     <MaterialIcons name="content-copy" size={12} color="#64748B" />
                   </TouchableOpacity>
@@ -458,7 +458,7 @@ const MyMembershipDetailsScreen = () => {
         ) : redemptionRows.length === 0 ? (
           <View style={styles.emptyLogsCard}>
             <View style={styles.emptyIconCircle}>
-              <MaterialIcons name="receipt-long" size={30} color="#028802" />
+              <MaterialIcons name="receipt-long" size={30} color="#6200EA" />
             </View>
             <Text style={styles.emptyLogsTitle}>{getTranslation('noorderredemptionsrecordedtitle')}</Text>
             <Text style={styles.emptyLogsSubtitle}>{getTranslation('noorderredemptionsrecordedsubtitle')}</Text>
@@ -542,9 +542,9 @@ const MyMembershipDetailsScreen = () => {
             activeOpacity={0.8}
           >
             {downloadingInvoice ? (
-              <ActivityIndicator size="small" color="#028802" />
+              <ActivityIndicator size="small" color="#6200EA" />
             ) : (
-              <MaterialIcons name="download" size={16} color="#028802" />
+              <MaterialIcons name="download" size={16} color="#6200EA" />
             )}
             <Text style={styles.secondaryBtnText}>{getTranslation('downloadinvoice')}</Text>
           </TouchableOpacity>
@@ -561,7 +561,7 @@ const MyMembershipDetailsScreen = () => {
           }
           activeOpacity={0.85}
         >
-          <LinearGradient colors={['#028802', '#026B02']} style={styles.primaryBtn}>
+          <LinearGradient colors={['#6200EA', '#4B00B5']} style={styles.primaryBtn}>
             <Text style={styles.primaryBtnText}>{getTranslation('viewplans')}</Text>
           </LinearGradient>
         </TouchableOpacity>
@@ -663,7 +663,7 @@ const styles = StyleSheet.create({
   priceVal: {
     fontSize: 21,
     fontWeight: '800',
-    color: '#028802',
+    color: '#6200EA',
     letterSpacing: -0.4,
   },
   priceCycle: {
@@ -694,8 +694,8 @@ const styles = StyleSheet.create({
     backgroundColor: '#F8FAFC',
   },
   tabPillActive: {
-    backgroundColor: '#028802',
-    borderColor: '#028802',
+    backgroundColor: '#6200EA',
+    borderColor: '#6200EA',
   },
   tabPillText: {
     fontSize: 13,
@@ -822,7 +822,7 @@ const styles = StyleSheet.create({
     color: '#0F172A',
   },
   detailValGreen: {
-    color: '#028802',
+    color: '#6200EA',
   },
   subSection: {
     borderTopWidth: 1,
@@ -1001,7 +1001,7 @@ const styles = StyleSheet.create({
   secondaryBtnText: {
     fontSize: 13,
     fontWeight: '700',
-    color: '#028802',
+    color: '#6200EA',
   },
   primaryBtnWrap: {
     flex: 1,
@@ -1032,7 +1032,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   missingBtn: {
-    backgroundColor: '#028802',
+    backgroundColor: '#6200EA',
     borderRadius: 10,
     paddingHorizontal: 20,
     paddingVertical: 10,

@@ -1070,7 +1070,7 @@ const AddTableReservation = () => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#028802" />
+                            <MaterialIcons name="lock" size={16} color="#6200EA" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>{getTranslation('completedepositpayment')}</Text>
                         </View>
                         <View style={styles.webViewHeaderSpacer} />

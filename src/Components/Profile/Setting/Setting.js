@@ -78,7 +78,7 @@ const SettingsScreen = () => {
                     label: getTranslation("language"),
                     icon: 'language',
                     iconType: 'material',
-                    iconColor: '#4CAF50',
+                    iconColor: '#6200EA',
                     screen: 'Language'
                 },
                 {
@@ -86,7 +86,7 @@ const SettingsScreen = () => {
                     label: getTranslation("datetime"),
                     icon: 'date-range',
                     iconType: 'material',
-                    iconColor: '#4CAF50',
+                    iconColor: '#6200EA',
                     screen: 'DateTimeSettings',
                     showDivider: true,
                     requiresAuth: true
@@ -101,7 +101,7 @@ const SettingsScreen = () => {
                     label: getTranslation("privacypolicy"),
                     icon: 'security',
                     iconType: 'material',
-                    iconColor: '#4CAF50',
+                    iconColor: '#6200EA',
                     screen: 'PrivacyPolicy'
                 }
             ]
@@ -114,7 +114,7 @@ const SettingsScreen = () => {
                     label: getTranslation("aboutus"),
                     icon: 'info-outline',
                     iconType: 'material',
-                    iconColor: '#4CAF50',
+                    iconColor: '#6200EA',
                     screen: 'AboutUs'
                 }
             ]

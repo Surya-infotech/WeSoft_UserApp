@@ -132,14 +132,14 @@ const AboutUsScreen = () => {
                         <View style={styles.infoContainer}>
                             {appDisplayVersion ? (
                                 <View style={styles.infoRow}>
-                                    <MaterialIcons name="info" size={20} color="#4CAF50" />
+                                    <MaterialIcons name="info" size={20} color="#6200EA" />
                                     <Text style={styles.infoLabel}>{getTranslation('version')}:</Text>
                                     <Text style={styles.infoValue}>{appDisplayVersion}</Text>
                                 </View>
                             ) : null}
                             {maintainedBy ? (
                                 <View style={styles.infoRow}>
-                                    <MaterialIcons name="engineering" size={20} color="#4CAF50" />
+                                    <MaterialIcons name="engineering" size={20} color="#6200EA" />
                                     <Text style={styles.infoLabel}>{getTranslation('maintainedby')}:</Text>
                                     <Text style={styles.infoValue} numberOfLines={3}>
                                         {maintainedBy}
@@ -156,16 +156,16 @@ const AboutUsScreen = () => {
                         <View style={styles.contactContainer}>
                             {phone ? (
                                 <TouchableOpacity style={styles.contactItem} onPress={handlePhonePress}>
-                                    <MaterialIcons name="phone" size={20} color="#4CAF50" />
+                                    <MaterialIcons name="phone" size={20} color="#6200EA" />
                                     <Text style={styles.contactText}>{phone}</Text>
-                                    <Icon name="external-link" size={16} color="#4CAF50" />
+                                    <Icon name="external-link" size={16} color="#6200EA" />
                                 </TouchableOpacity>
                             ) : null}
                             {contactEmail ? (
                                 <TouchableOpacity style={styles.contactItem} onPress={handleEmailPress}>
-                                    <MaterialIcons name="email" size={20} color="#4CAF50" />
+                                    <MaterialIcons name="email" size={20} color="#6200EA" />
                                     <Text style={styles.contactText}>{contactEmail}</Text>
-                                    <Icon name="external-link" size={16} color="#4CAF50" />
+                                    <Icon name="external-link" size={16} color="#6200EA" />
                                 </TouchableOpacity>
                             ) : null}
                         </View>

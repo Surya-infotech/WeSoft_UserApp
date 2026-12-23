@@ -775,7 +775,7 @@ const TableReservationDetails = () => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#028802" />
+                            <MaterialIcons name="lock" size={16} color="#6200EA" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>{getTranslation('completedepositpayment')}</Text>
                         </View>
                         <View style={styles.webViewHeaderSpacer} />
@@ -1368,7 +1368,7 @@ const styles = StyleSheet.create({
     depositPayButtonMain: {
         borderRadius: theme.borderRadius.lg,
         overflow: 'hidden',
-        shadowColor: '#059669',
+        shadowColor: '#6200EA',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.25,
         shadowRadius: 8,

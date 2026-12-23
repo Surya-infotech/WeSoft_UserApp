@@ -193,7 +193,7 @@ export const formatMembershipDateValue = (iso, formattedFallback = '') => {
   });
 };
 
-export const resolvePlanAccent = (color, fallback = '#028802') => {
+export const resolvePlanAccent = (color, fallback = '#6200EA') => {
   const normalized = String(color || '').trim().toLowerCase();
   if (!normalized || normalized === '#0d9488' || normalized === '#0f766e') {
     return fallback;

@@ -151,8 +151,8 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: '#BBF7D0',
-    backgroundColor: '#F0FDF4',
+    borderColor: '#C8B6FF',
+    backgroundColor: '#F5F6FA',
   },
   input: {
     flex: 1,

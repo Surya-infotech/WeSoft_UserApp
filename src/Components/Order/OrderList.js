@@ -336,7 +336,7 @@ const OrderList = () => {
                     <View style={styles.searchWrapper}>
                         <View style={styles.searchInputContainer}>
                             <View style={styles.searchIconWrapper}>
-                                <Icon name="search" size={22} color="#4CAF50" />
+                                <Icon name="search" size={22} color="#6200EA" />
                             </View>
                             <TextInput
                                 style={styles.searchInput}
@@ -609,10 +609,10 @@ const styles = StyleSheet.create({
         backgroundColor: '#fff',
         borderRadius: 16,
         borderWidth: 2,
-        borderColor: '#4CAF50',
+        borderColor: '#6200EA',
         paddingHorizontal: 6,
         paddingVertical: 6,
-        shadowColor: '#4CAF50',
+        shadowColor: '#6200EA',
         shadowOffset: {
             width: 0,
             height: 4,
@@ -625,7 +625,7 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: 8,
@@ -642,11 +642,11 @@ const styles = StyleSheet.create({
         width: 36,
         height: 36,
         borderRadius: 12,
-        backgroundColor: '#4CAF50',
+        backgroundColor: '#6200EA',
         justifyContent: 'center',
         alignItems: 'center',
         marginLeft: 6,
-        shadowColor: '#4CAF50',
+        shadowColor: '#6200EA',
         shadowOffset: {
             width: 0,
             height: 3,

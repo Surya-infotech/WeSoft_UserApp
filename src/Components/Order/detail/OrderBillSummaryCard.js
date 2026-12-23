@@ -273,7 +273,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                         <View style={[styles.paymentSummaryCard, hasRefund && styles.paymentSummaryCardHasRefund]}>
                             <View style={styles.paymentSummaryHeader}>
                                 <View style={styles.paymentSummaryIconWrap}>
-                                    <MaterialIcons name="payments" size={16} color="#028802" />
+                                    <MaterialIcons name="payments" size={16} color="#6200EA" />
                                 </View>
                                 <Text style={styles.paymentSummaryTitle}>{getTranslation("paymentsummary")}</Text>
                             </View>
@@ -282,7 +282,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                                 {gcPaid > 0 && (
                                     <View style={styles.paymentSummaryRow}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="card-giftcard" size={15} color="#028802" />
+                                            <MaterialIcons name="card-giftcard" size={15} color="#6200EA" />
                                             <Text style={styles.paymentSummaryLabel}>{getTranslation("giftcardpaid")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryDeductionValue}>- {fmt(gcPaid)}</Text>
@@ -291,7 +291,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                                 {walPaid > 0 && (
                                     <View style={styles.paymentSummaryRow}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="account-balance-wallet" size={15} color="#028802" />
+                                            <MaterialIcons name="account-balance-wallet" size={15} color="#6200EA" />
                                             <Text style={styles.paymentSummaryLabel}>{getTranslation("walletpaid")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryDeductionValue}>- {fmt(walPaid)}</Text>

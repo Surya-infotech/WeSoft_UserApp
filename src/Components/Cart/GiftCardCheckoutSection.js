@@ -216,7 +216,7 @@ const GiftCardCheckoutSection = ({
                 <View style={styles.webBox}>
                     <View style={styles.webBoxHead}>
                         <View style={styles.webHeadLabel}>
-                            <MaterialIcons name="card-giftcard" size={18} color="#028802" />
+                            <MaterialIcons name="card-giftcard" size={18} color="#6200EA" />
                             <Text style={styles.webHeadTitle}>{getTranslation('giftcards')}</Text>
                         </View>
                     </View>
@@ -638,16 +638,16 @@ const styles = StyleSheet.create({
         paddingHorizontal: 11,
         borderRadius: 999,
         borderWidth: 1,
-        borderColor: '#028802',
+        borderColor: '#6200EA',
         backgroundColor: '#FFFFFF',
     },
     webSavedChipActive: {
-        backgroundColor: '#028802',
+        backgroundColor: '#6200EA',
     },
     webSavedChipText: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#028802',
+        color: '#6200EA',
     },
     webAppliedItem: {
         flexDirection: 'row',
@@ -700,7 +700,7 @@ const styles = StyleSheet.create({
         textAlign: 'left',
     },
     webAmountInputFocused: {
-        borderColor: '#028802',
+        borderColor: '#6200EA',
     },
     webRemoveBtn: {
         width: 34,

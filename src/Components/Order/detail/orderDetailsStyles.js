@@ -670,12 +670,12 @@ const styles = StyleSheet.create({
     },
     discountRowLabel: {
         fontSize: 14,
-        color: "#028802",
+        color: "#6200EA",
         fontWeight: "700",
     },
     discountRowValue: {
         fontSize: 14,
-        color: "#028802",
+        color: "#6200EA",
         fontWeight: "800",
     },
     membershipBreakdownSubtext: {
@@ -911,7 +911,7 @@ const styles = StyleSheet.create({
     paymentSummaryDeductionValue: {
         fontSize: 13,
         fontWeight: "700",
-        color: "#028802",
+        color: "#6200EA",
     },
     paymentSummaryRemainingLabel: {
         fontSize: 13,

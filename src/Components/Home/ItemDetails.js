@@ -646,8 +646,8 @@ const styles = StyleSheet.create({
         borderBottomRightRadius: 12,
     },
     selectedAddonItem: {
-        backgroundColor: '#e8f5e9',
-        borderColor: '#28a745',
+        backgroundColor: '#EDE5FF',
+        borderColor: '#6200EA',
     },
     addonTextContainer: {
         flex: 1,

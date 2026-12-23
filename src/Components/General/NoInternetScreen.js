@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
     marginBottom: 30,
   },
   retryButton: {
-    backgroundColor: '#4CAF50',
+    backgroundColor: '#6200EA',
     paddingHorizontal: 30,
     paddingVertical: 15,
     borderRadius: 25,

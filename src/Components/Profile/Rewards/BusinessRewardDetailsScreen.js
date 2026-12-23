@@ -175,11 +175,11 @@ const BusinessRewardDetailsScreen = () => {
                 value: `+${program.signupBonusPoints} ${getTranslation('loyaltypointsabbr')}`,
                 sub: null,
                 icon: 'person-add',
-                bg: '#f0fdf4',
-                border: '#bbf7d0',
-                iconBg: 'rgba(2, 136, 2, 0.12)',
-                iconColor: '#028802',
-                ptsColor: '#15803d',
+                bg: '#EDE5FF',
+                border: '#C8B6FF',
+                iconBg: 'rgba(98, 0, 234, 0.12)',
+                iconColor: '#6200EA',
+                ptsColor: '#4B00B5',
             },
             Number(program.firstOrderBonusPoints || 0) > 0 && {
                 key: 'firstOrder',
@@ -324,7 +324,7 @@ const BusinessRewardDetailsScreen = () => {
                     }
                 >
                     <LinearGradient
-                        colors={['#064e3b', '#028802', '#16a34a']}
+                        colors={['#100B29', '#6200EA', '#A78BFA']}
                         locations={[0, 0.65, 1]}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 1 }}
@@ -883,7 +883,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: theme.spacing.lg,
         marginBottom: theme.spacing.md,
-        shadowColor: '#028802',
+        shadowColor: '#6200EA',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.2,
         shadowRadius: 10,

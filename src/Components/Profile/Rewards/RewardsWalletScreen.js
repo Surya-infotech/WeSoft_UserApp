@@ -117,7 +117,7 @@ const RewardsWalletScreen = () => {
                     }
                 >
                     <LinearGradient
-                        colors={['#064e3b', '#028802', '#16a34a']}
+                        colors={['#100B29', '#6200EA', '#A78BFA']}
                         locations={[0, 0.65, 1]}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 1 }}
@@ -151,7 +151,7 @@ const RewardsWalletScreen = () => {
                                     {getTranslation('loyaltylifetimeearned')}
                                 </Text>
                                 <View style={styles.heroStatValRow}>
-                                    <MaterialIcons name="trending-up" size={16} color="#86EFAC" />
+                                    <MaterialIcons name="trending-up" size={16} color="#C8B6FF" />
                                     <Text style={styles.heroStatValue}>
                                         {totalEarnedAllBrands} {getTranslation('loyaltypointsabbr')}
                                     </Text>
@@ -284,7 +284,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: theme.spacing.lg,
         marginBottom: theme.spacing.lg,
-        shadowColor: '#028802',
+        shadowColor: '#6200EA',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.2,
         shadowRadius: 10,

@@ -154,7 +154,7 @@ const GiftCardsScreen = () => {
                                 <View style={styles.cardInner}>
                                     <View style={styles.selectBizRow}>
                                         <LinearGradient
-                                            colors={['#E8F5E9', '#C8E6C9']}
+                                            colors={['#EDE5FF', '#C8B6FF']}
                                             style={styles.sectionIconBox}
                                         >
                                             <MaterialIcons name="storefront" size={18} color={theme.colors.success} />
@@ -203,7 +203,7 @@ const GiftCardsScreen = () => {
 
                         <View style={styles.sectionHeaderRow}>
                             <LinearGradient
-                                colors={['#E8F5E9', '#C8E6C9']}
+                                colors={['#EDE5FF', '#C8B6FF']}
                                 style={styles.sectionIconBox}
                             >
                                 <MaterialIcons name="card-giftcard" size={18} color={theme.colors.success} />
@@ -213,7 +213,7 @@ const GiftCardsScreen = () => {
 
                         {giftCards.length === 0 ? (
                             <View style={styles.emptyCardsBox}>
-                                <LinearGradient colors={['#EAF7ED', '#D4F0DC']} style={styles.emptyCardsIconCircle}>
+                                <LinearGradient colors={['#EDE5FF', '#C8B6FF']} style={styles.emptyCardsIconCircle}>
                                     <MaterialIcons name="card-giftcard" size={30} color={theme.colors.success} />
                                 </LinearGradient>
                                 <Text style={styles.emptyCardsTitle}>{getTranslation('gcnogiftcardsfound')}</Text>
@@ -252,7 +252,7 @@ const GiftCardsScreen = () => {
                                             <View style={styles.issuedCardHeader}>
                                                 <View style={styles.issuedCardHeaderLeft}>
                                                     <LinearGradient
-                                                        colors={['#E8F5E9', '#C8E6C9']}
+                                                        colors={['#EDE5FF', '#C8B6FF']}
                                                         style={styles.issuedCardIconBox}
                                                     >
                                                         <MaterialIcons name="card-giftcard" size={18} color={theme.colors.success} />

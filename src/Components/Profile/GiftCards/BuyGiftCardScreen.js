@@ -256,7 +256,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                         <View style={styles.cardInner}>
                             <View style={styles.cardTitleRow}>
                                 <LinearGradient
-                                    colors={['#E8F5E9', '#C8E6C9']}
+                                    colors={['#EDE5FF', '#C8B6FF']}
                                     style={styles.sectionIconBox}
                                 >
                                     <MaterialIcons name="payments" size={18} color={theme.colors.success} />
@@ -321,7 +321,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                         <View style={styles.cardInner}>
                             <View style={styles.cardTitleRow}>
                                 <LinearGradient
-                                    colors={['#E8F5E9', '#C8E6C9']}
+                                    colors={['#EDE5FF', '#C8B6FF']}
                                     style={styles.sectionIconBox}
                                 >
                                     <MaterialIcons name="account-balance-wallet" size={18} color={theme.colors.success} />
@@ -389,7 +389,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#028802" />
+                            <MaterialIcons name="lock" size={16} color="#6200EA" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>
                                 {getTranslation('giftcards')}
                             </Text>
@@ -533,7 +533,7 @@ const styles = StyleSheet.create({
     },
     gatewayOptionActive: {
         borderColor: theme.colors.success,
-        backgroundColor: '#F2FBF5',
+        backgroundColor: '#EDE5FF',
     },
     gatewayText: {
         fontSize: theme.fontSizes.base,
@@ -599,7 +599,7 @@ const styles = StyleSheet.create({
         color: '#0F172A',
     },
     modalDoneBtn: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#EDE5FF',
         paddingVertical: 6,
         paddingHorizontal: 14,
         borderRadius: 16,

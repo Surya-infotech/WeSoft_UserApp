@@ -392,7 +392,7 @@ const styles = StyleSheet.create({
         lineHeight: 28,
     },
     itemPriceBadgeDrawer: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         paddingHorizontal: theme.spacing.md + 2,
         paddingVertical: theme.spacing.sm,
         borderRadius: theme.borderRadius.lg,
@@ -446,7 +446,7 @@ const styles = StyleSheet.create({
         borderBottomRightRadius: theme.borderRadius.lg,
     },
     selectedAddonItem: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         borderColor: theme.colors.accent,
     },
     addonTextContainer: {

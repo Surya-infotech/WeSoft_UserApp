@@ -243,7 +243,7 @@ export const ShowcaseNavCard = ({ name, imageUrl, onPress, style }) => (
         {name}
       </Text>
       <View style={styles.navCardArrowPill}>
-        <MaterialIcons name="chevron-right" size={18} color="#028802" />
+        <MaterialIcons name="chevron-right" size={18} color="#6200EA" />
       </View>
     </View>
   </TouchableOpacity>

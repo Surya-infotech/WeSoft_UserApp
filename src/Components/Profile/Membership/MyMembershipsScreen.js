@@ -198,7 +198,7 @@ const MyMembershipsScreen = () => {
           <View style={styles.searchWrapper}>
             <View style={styles.searchInputContainer}>
               <View style={styles.searchIconWrapper}>
-                <Icon name="search" size={22} color="#4CAF50" />
+                <Icon name="search" size={22} color="#6200EA" />
               </View>
               <TextInput
                 style={styles.searchInput}
@@ -227,8 +227,8 @@ const MyMembershipsScreen = () => {
           <RefreshControl
             refreshing={refreshing}
             onRefresh={() => loadData(true)}
-            tintColor="#028802"
-            colors={['#028802', theme.colors.primary]}
+            tintColor="#6200EA"
+            colors={['#6200EA', theme.colors.primary]}
             progressBackgroundColor="#ffffff"
           />
         }
@@ -249,7 +249,7 @@ const MyMembershipsScreen = () => {
                 <MaterialIcons
                   name="storefront"
                   size={14}
-                  color={branchFilter === 'all' ? '#028802' : '#64748B'}
+                  color={branchFilter === 'all' ? '#6200EA' : '#64748B'}
                 />
                 <Text style={[styles.branchChipText, branchFilter === 'all' && styles.branchChipTextActive]}>
                   {getTranslation('allbranches')}
@@ -289,7 +289,7 @@ const MyMembershipsScreen = () => {
             }
           >
             <LinearGradient
-              colors={['#028802', '#026B02']}
+              colors={['#6200EA', '#4B00B5']}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 0 }}
               style={styles.exploreBanner}
@@ -311,7 +311,7 @@ const MyMembershipsScreen = () => {
         {memberships.length === 0 ? (
           <View style={styles.emptyContainer}>
             <View style={styles.emptyIconCircle}>
-              <MaterialIcons name="card-membership" size={46} color="#028802" />
+              <MaterialIcons name="card-membership" size={46} color="#6200EA" />
             </View>
             <Text style={styles.emptyTitle}>{getTranslation('noactivemembershipsyet')}</Text>
             <Text style={styles.emptySubtitle}>{getTranslation('joinvipclubdescription')}</Text>
@@ -329,7 +329,7 @@ const MyMembershipsScreen = () => {
                   })
                 }
               >
-                <LinearGradient colors={['#028802', '#026B02']} style={styles.emptyBtn}>
+                <LinearGradient colors={['#6200EA', '#4B00B5']} style={styles.emptyBtn}>
                   <Text style={styles.emptyBtnText}>{getTranslation('viewplans')}</Text>
                 </LinearGradient>
               </TouchableOpacity>
@@ -357,7 +357,7 @@ const MyMembershipsScreen = () => {
         ) : (
           filteredMemberships.map((m) => {
             const snap = m.planname ? m : (m.planSnapshot || m);
-            const accent = resolvePlanAccent(m.accentColor || snap.badgeColor, '#028802');
+            const accent = resolvePlanAccent(m.accentColor || snap.badgeColor, '#6200EA');
             const statusColors = getMembershipStatusStyle(m.status);
             const hasPaidReceipt = Array.isArray(m.paymentHistory) && m.paymentHistory.length > 0;
             const totalPaid = hasPaidReceipt
@@ -392,7 +392,7 @@ const MyMembershipsScreen = () => {
                         handleShareCode(m.memberCode);
                       }}
                     >
-                      <MaterialIcons name="qr-code-2" size={14} color="#028802" />
+                      <MaterialIcons name="qr-code-2" size={14} color="#6200EA" />
                       <Text style={styles.codeBadgeText}>{m.memberCode || '-'}</Text>
                       <MaterialIcons name="share" size={12} color="#64748B" />
                     </TouchableOpacity>
@@ -413,7 +413,7 @@ const MyMembershipsScreen = () => {
                       <MaterialIcons
                         name={PLAN_ICON_NAMES[snap.icon || m.icon] || 'workspace-premium'}
                         size={22}
-                        color="#028802"
+                        color="#6200EA"
                       />
                     </LinearGradient>
                     <View style={styles.brandMetaCol}>
@@ -432,7 +432,7 @@ const MyMembershipsScreen = () => {
                   {/* 3. Payment & Validity Meta Row */}
                   <View style={styles.tileMetaRow}>
                     <View style={styles.paymentBadgePill}>
-                      <MaterialIcons name="payments" size={14} color="#028802" />
+                      <MaterialIcons name="payments" size={14} color="#6200EA" />
                       <Text style={styles.paymentBadgeText}>{formatAmt(totalPaid, m)}</Text>
                     </View>
 
@@ -477,9 +477,9 @@ const MyMembershipsScreen = () => {
                           activeOpacity={0.75}
                         >
                           {isDownloading ? (
-                            <ActivityIndicator size="small" color="#028802" />
+                            <ActivityIndicator size="small" color="#6200EA" />
                           ) : (
-                            <MaterialIcons name="download" size={18} color="#028802" />
+                            <MaterialIcons name="download" size={18} color="#6200EA" />
                           )}
                         </TouchableOpacity>
                       );
@@ -527,10 +527,10 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
     borderRadius: 16,
     borderWidth: 2,
-    borderColor: '#4CAF50',
+    borderColor: '#6200EA',
     paddingHorizontal: 6,
     paddingVertical: 6,
-    shadowColor: '#4CAF50',
+    shadowColor: '#6200EA',
     shadowOffset: {
       width: 0,
       height: 4,
@@ -560,11 +560,11 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 12,
-    backgroundColor: '#4CAF50',
+    backgroundColor: '#6200EA',
     justifyContent: 'center',
     alignItems: 'center',
     marginLeft: 6,
-    shadowColor: '#4CAF50',
+    shadowColor: '#6200EA',
     shadowOffset: {
       width: 0,
       height: 3,
@@ -584,7 +584,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     marginBottom: 14,
     overflow: 'hidden',
-    shadowColor: '#028802',
+    shadowColor: '#6200EA',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.2,
     shadowRadius: 8,
@@ -636,7 +636,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   branchChipActive: {
-    borderColor: '#028802',
+    borderColor: '#6200EA',
     backgroundColor: '#F0FDF4',
   },
   branchChipText: {
@@ -645,7 +645,7 @@ const styles = StyleSheet.create({
     color: '#475569',
   },
   branchChipTextActive: {
-    color: '#028802',
+    color: '#6200EA',
     fontWeight: '700',
   },
   card: {
@@ -759,7 +759,7 @@ const styles = StyleSheet.create({
   paymentBadgeText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#028802',
+    color: '#6200EA',
   },
   datePill: {
     flexDirection: 'row',
@@ -804,7 +804,7 @@ const styles = StyleSheet.create({
   footerPriceVal: {
     fontSize: 19,
     fontWeight: '800',
-    color: '#028802',
+    color: '#6200EA',
     letterSpacing: -0.3,
   },
   cardFooterActions: {

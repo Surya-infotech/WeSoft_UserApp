@@ -107,8 +107,8 @@ const PrivacyPolicyScreen = () => {
                     <View style={styles.gridContainer}>
                         <View style={styles.featureCard}>
                             <View style={styles.cardHeaderRow}>
-                                <View style={[styles.cardTag, { backgroundColor: '#DCFCE7' }]}>
-                                    <Text style={[styles.cardTagText, { color: '#15803D' }]}>Diners & Guests</Text>
+                                <View style={[styles.cardTag, { backgroundColor: '#EDE5FF' }]}>
+                                    <Text style={[styles.cardTagText, { color: '#4B00B5' }]}>Diners & Guests</Text>
                                 </View>
                                 <Text style={styles.cardTitle}>Contactless Table Ordering</Text>
                             </View>

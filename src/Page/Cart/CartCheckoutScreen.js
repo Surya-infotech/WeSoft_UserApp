@@ -1123,13 +1123,13 @@ const CartCheckoutScreen = () => {
 
                 <View style={styles.paymentCard}>
                     <View style={styles.paymentCardHeader}>
-                        <MaterialIcons name="account-balance-wallet" size={22} color="#028802" />
+                        <MaterialIcons name="account-balance-wallet" size={22} color="#6200EA" />
                         <Text style={styles.sectionTitle}>{getTranslation('paymentmethod')}</Text>
                     </View>
 
                     {loadingGateways && isDelivery ? (
                         <View style={styles.providerLoadingRow}>
-                            <ActivityIndicator size="small" color="#028802" />
+                            <ActivityIndicator size="small" color="#6200EA" />
                             <Text style={styles.providerLoadingText}>{getTranslation('processingpayment')}</Text>
                         </View>
                     ) : isDelivery && activeGateways.length === 0 ? (
@@ -1173,7 +1173,7 @@ const CartCheckoutScreen = () => {
                                             </Text>
                                         </View>
                                         {selectedPaymentMethod === 'Cash' ? (
-                                            <MaterialIcons name="check-circle" size={22} color="#028802" />
+                                            <MaterialIcons name="check-circle" size={22} color="#6200EA" />
                                         ) : null}
                                     </TouchableOpacity>
                                 ) : null}
@@ -1232,7 +1232,7 @@ const CartCheckoutScreen = () => {
                                                 </Text>
                                             </View>
                                             {isSelectedGw ? (
-                                                <MaterialIcons name="check-circle" size={22} color="#028802" />
+                                                <MaterialIcons name="check-circle" size={22} color="#6200EA" />
                                             ) : null}
                                         </TouchableOpacity>
                                     );
@@ -1241,7 +1241,7 @@ const CartCheckoutScreen = () => {
 
                             {loadingGateways && !isDelivery ? (
                                 <View style={[styles.providerLoadingRow, { marginTop: theme.spacing.sm }]}>
-                                    <ActivityIndicator size="small" color="#028802" />
+                                    <ActivityIndicator size="small" color="#6200EA" />
                                     <Text style={styles.providerLoadingText}>{getTranslation('processingpayment')}</Text>
                                 </View>
                             ) : null}
@@ -1305,7 +1305,7 @@ const CartCheckoutScreen = () => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#028802" />
+                            <MaterialIcons name="lock" size={16} color="#6200EA" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>
                                 {pendingPayment?.provider
                                     ? getTranslation(pendingPayment.provider)
@@ -1483,7 +1483,7 @@ const styles = StyleSheet.create({
         gap: 12,
     },
     paymentOptionCardSelected: {
-        borderColor: '#028802',
+        borderColor: '#6200EA',
         backgroundColor: '#F0FDF4',
     },
     paymentOptionIconWrap: {
@@ -1497,8 +1497,8 @@ const styles = StyleSheet.create({
         justifyContent: 'center',
     },
     paymentCashIconWrapSelected: {
-        backgroundColor: '#028802',
-        borderColor: '#028802',
+        backgroundColor: '#6200EA',
+        borderColor: '#6200EA',
     },
     paymentGatewayIconWrapSelected: {
         backgroundColor: '#FFFFFF',
@@ -1518,7 +1518,7 @@ const styles = StyleSheet.create({
         color: '#0F172A',
     },
     paymentOptionTitleSelected: {
-        color: '#028802',
+        color: '#6200EA',
     },
     paymentOptionSubtitle: {
         fontSize: theme.fontSizes.sm,

@@ -67,7 +67,7 @@ const MembershipPlanDetailsScreen = () => {
     return (
       <SafeAreaView style={styles.container} edges={['bottom']}>
         <View style={styles.missingWrap}>
-          <MaterialIcons name="card-membership" size={44} color="#028802" />
+          <MaterialIcons name="card-membership" size={44} color="#6200EA" />
           <Text style={styles.missingText}>{getTranslation('nomembershipplansfound')}</Text>
           <TouchableOpacity style={styles.missingBtn} onPress={() => navigation.goBack()} activeOpacity={0.85}>
             <Text style={styles.missingBtnText}>{getTranslation('goback')}</Text>
@@ -140,7 +140,7 @@ const MembershipPlanDetailsScreen = () => {
   return (
     <SafeAreaView style={styles.container} edges={['bottom']}>
       <LinearGradient
-        colors={[accentColor, '#22C55E']}
+        colors={[accentColor, '#A78BFA']}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
         style={styles.topAccentBar}
@@ -223,7 +223,7 @@ const MembershipPlanDetailsScreen = () => {
               {allPerks.map((perk) => (
                 <View key={perk.key} style={styles.perkItemRow}>
                   <View style={styles.perkCheckCircle}>
-                    <MaterialIcons name="check" size={13} color="#028802" />
+                    <MaterialIcons name="check" size={13} color="#6200EA" />
                   </View>
                   <Text style={styles.perkItemText}>{perk.text}</Text>
                 </View>
@@ -299,7 +299,7 @@ const MembershipPlanDetailsScreen = () => {
               </View>
             ) : (
               <LinearGradient
-                colors={actionState.mode === 'queue' ? ['#0F766E', '#0D9488'] : ['#028802', '#026B02']}
+                colors={actionState.mode === 'queue' ? ['#4B00B5', '#6200EA'] : ['#6200EA', '#4B00B5']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.ctaBtn}
@@ -442,7 +442,7 @@ const styles = StyleSheet.create({
   priceText: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#028802',
+    color: '#6200EA',
   },
   planCycle: {
     fontSize: 14,
@@ -671,7 +671,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   missingBtn: {
-    backgroundColor: '#028802',
+    backgroundColor: '#6200EA',
     borderRadius: 10,
     paddingHorizontal: 20,
     paddingVertical: 10,

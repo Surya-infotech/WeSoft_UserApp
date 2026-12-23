@@ -1192,7 +1192,7 @@ const OrderPayBillModal = ({ visible, onClose, order, onSettled, onRequireSignIn
                                                 <Text style={[styles.methodText, isSelected && styles.methodTextSelected]} numberOfLines={1}>
                                                     {gwKey ? getTranslation(gwKey) : ''}
                                                 </Text>
-                                                {isSelected && <MaterialIcons name="check-circle" size={18} color="#028802" />}
+                                                {isSelected && <MaterialIcons name="check-circle" size={18} color="#6200EA" />}
                                             </TouchableOpacity>
                                         );
                                     })}
@@ -1204,12 +1204,12 @@ const OrderPayBillModal = ({ visible, onClose, order, onSettled, onRequireSignIn
                                         activeOpacity={0.85}
                                     >
                                         <View style={styles.methodIconWrap}>
-                                            <MaterialIcons name="payments" size={18} color={selectedRemainingMethod === 'Cash' ? '#028802' : '#64748B'} />
+                                            <MaterialIcons name="payments" size={18} color={selectedRemainingMethod === 'Cash' ? '#6200EA' : '#64748B'} />
                                         </View>
                                         <Text style={[styles.methodText, selectedRemainingMethod === 'Cash' && styles.methodTextSelected]} numberOfLines={1}>
                                             {getTranslation('payatcounter')}
                                         </Text>
-                                        {selectedRemainingMethod === 'Cash' && <MaterialIcons name="check-circle" size={18} color="#028802" />}
+                                        {selectedRemainingMethod === 'Cash' && <MaterialIcons name="check-circle" size={18} color="#6200EA" />}
                                     </TouchableOpacity>
                                 </View>
                             </View>
@@ -1381,7 +1381,7 @@ const styles = StyleSheet.create({
         lineHeight: 17,
     },
     sessionSignInBtn: {
-        backgroundColor: '#028802',
+        backgroundColor: '#6200EA',
         paddingHorizontal: 12,
         paddingVertical: 7,
         borderRadius: 8,
@@ -1404,7 +1404,7 @@ const styles = StyleSheet.create({
     rateBadgePill: { backgroundColor: '#F1F5F9', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2 },
     rateBadgeText: { fontSize: 11.5, fontWeight: '600', color: '#64748B' },
     discountBadgePill: { backgroundColor: '#DCFCE7' },
-    discountBadgeText: { color: '#028802' },
+    discountBadgeText: { color: '#6200EA' },
     loyaltyBadgePill: { backgroundColor: '#FEF3C7' },
     loyaltyBadgeText: { color: '#B45309' },
     subtotalRow: { paddingBottom: 6, borderBottomWidth: 1, borderBottomColor: '#E2E8F0' },
@@ -1456,8 +1456,8 @@ const styles = StyleSheet.create({
     totalLabel: { fontSize: 14.5, fontWeight: '700', color: '#0F172A' },
     totalValue: { fontSize: 15, fontWeight: '800', color: '#0F172A' },
     remainingRow: { borderTopWidth: 1, borderTopColor: '#CBD5E1', paddingTop: 8, marginTop: 2 },
-    remainingLabel: { fontSize: 15.5, fontWeight: '800', color: '#028802' },
-    remainingValue: { fontSize: 16.5, fontWeight: '800', color: '#028802' },
+    remainingLabel: { fontSize: 15.5, fontWeight: '800', color: '#6200EA' },
+    remainingValue: { fontSize: 16.5, fontWeight: '800', color: '#6200EA' },
     methodSection: { gap: 8, marginTop: 2 },
     methodTitle: { fontSize: 14, fontWeight: '700', color: '#0F172A' },
     gatewayGrid: {
@@ -1478,7 +1478,7 @@ const styles = StyleSheet.create({
         borderColor: '#E2E8F0',
         gap: 8,
     },
-    methodCardSelected: { borderColor: '#028802', backgroundColor: '#F0FDF4' },
+    methodCardSelected: { borderColor: '#6200EA', backgroundColor: '#F0FDF4' },
     methodIconWrap: {
         width: 28,
         height: 28,
@@ -1491,7 +1491,7 @@ const styles = StyleSheet.create({
     },
     gatewayImg: { width: 18, height: 18 },
     methodText: { flex: 1, fontSize: 13.5, fontWeight: '700', color: '#1E293B' },
-    methodTextSelected: { color: '#028802' },
+    methodTextSelected: { color: '#6200EA' },
     footer: {
         flexDirection: 'row',
         alignItems: 'center',
@@ -1519,7 +1519,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     payBtn: {
-        backgroundColor: '#028802',
+        backgroundColor: '#6200EA',
         borderRadius: 10,
         paddingHorizontal: 18,
         paddingVertical: 11,

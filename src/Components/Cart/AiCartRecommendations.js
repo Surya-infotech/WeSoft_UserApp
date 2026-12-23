@@ -126,9 +126,9 @@ const styles = StyleSheet.create({
     marginBottom: 8,
     padding: 10,
     borderRadius: 12,
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#EDE5FF',
     borderWidth: 1,
-    borderColor: '#BBF7D0',
+    borderColor: '#C8B6FF',
   },
   headerRow: {
     flexDirection: 'row',
@@ -139,7 +139,7 @@ const styles = StyleSheet.create({
   headerText: {
     fontSize: 12.5,
     fontWeight: '700',
-    color: '#15803D',
+    color: '#4B00B5',
   },
   scrollRow: {
     gap: 8,
@@ -151,7 +151,7 @@ const styles = StyleSheet.create({
     gap: 8,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#86EFAC',
+    borderColor: '#C8B6FF',
     borderRadius: 10,
     paddingHorizontal: 10,
     paddingVertical: 7,
@@ -169,7 +169,7 @@ const styles = StyleSheet.create({
   cardPrice: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#15803D',
+    color: '#6200EA',
     marginTop: 2,
   },
   addBtn: {

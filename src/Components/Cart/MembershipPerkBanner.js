@@ -117,7 +117,7 @@ const MembershipPerkBanner = ({
               {orderDiscApplied > 0 && (
                 <View style={styles.breakdownRow}>
                   <View style={styles.breakdownLabelRow}>
-                    <MaterialIcons name="local-offer" size={14} color="#028802" />
+                    <MaterialIcons name="local-offer" size={14} color="#6200EA" />
                     <Text style={styles.breakdownLabel}>{planDiscountRowLabel}</Text>
                   </View>
                   <Text style={styles.breakdownAmt}>-{formatPrice(orderDiscApplied)}</Text>
@@ -127,7 +127,7 @@ const MembershipPerkBanner = ({
               {redeemed.map((r, idx) => (
                 <View key={`red_${r.itemid}_${r.periodKey || idx}`} style={styles.breakdownRow}>
                   <View style={styles.breakdownLabelRow}>
-                    <MaterialIcons name="check-circle-outline" size={14} color="#028802" />
+                    <MaterialIcons name="check-circle-outline" size={14} color="#6200EA" />
                     <Text style={styles.breakdownLabel}>
                       {getTranslation('free')} {r.itemname || `${getTranslation('item')} #${r.itemid}`} ×{r.qty}
                     </Text>
@@ -140,7 +140,7 @@ const MembershipPerkBanner = ({
 
           {showUnlockHint && (
             <View style={styles.unlockHintBox}>
-              <MaterialIcons name="info-outline" size={15} color="#026B02" />
+              <MaterialIcons name="info-outline" size={15} color="#4B00B5" />
               <Text style={styles.unlockHintText}>
                 {getTranslation('addmoretounlockdiscount', {
                   amount: formatPrice(shortfall),
@@ -185,7 +185,7 @@ const MembershipPerkBanner = ({
     return (
       <TouchableOpacity activeOpacity={0.85} style={styles.upsellCard} onPress={onPressJoin}>
         <View style={styles.upsellLeft}>
-          <MaterialIcons name="auto-awesome" size={18} color="#028802" />
+          <MaterialIcons name="auto-awesome" size={18} color="#6200EA" />
           <Text style={styles.upsellText}>
             {getTranslation('joinplansaveorder', {
               plan: up.planname,
@@ -207,7 +207,7 @@ const MembershipPerkBanner = ({
 const styles = StyleSheet.create({
   card: {
     borderWidth: 1,
-    borderColor: '#86EFAC',
+    borderColor: '#C8B6FF',
     backgroundColor: '#F0FDF4',
     borderRadius: theme.borderRadius.lg,
     overflow: 'hidden',
@@ -259,7 +259,7 @@ const styles = StyleSheet.create({
     flexShrink: 1,
   },
   badgePill: {
-    backgroundColor: '#028802',
+    backgroundColor: '#6200EA',
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: theme.borderRadius.sm,
@@ -326,7 +326,7 @@ const styles = StyleSheet.create({
   },
   breakdownAmt: {
     fontSize: theme.fontSizes.xs,
-    color: '#028802',
+    color: '#6200EA',
     fontWeight: theme.fontWeights.extrabold,
   },
   unlockHintBox: {
@@ -343,7 +343,7 @@ const styles = StyleSheet.create({
   unlockHintText: {
     flex: 1,
     fontSize: theme.fontSizes.xs,
-    color: '#026B02',
+    color: '#4B00B5',
     fontWeight: theme.fontWeights.semibold,
     lineHeight: 16,
   },
@@ -385,7 +385,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   reapplyBtn: {
-    backgroundColor: '#028802',
+    backgroundColor: '#6200EA',
     paddingHorizontal: 11,
     paddingVertical: 6,
     borderRadius: 8,
@@ -422,7 +422,7 @@ const styles = StyleSheet.create({
     lineHeight: 17,
   },
   joinPill: {
-    backgroundColor: '#028802',
+    backgroundColor: '#6200EA',
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,

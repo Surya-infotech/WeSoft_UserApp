@@ -327,9 +327,9 @@ const styles = StyleSheet.create({
         gap: 6,
     },
     weightBadge: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#EDE5FF',
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#C8B6FF',
         paddingHorizontal: 6,
         paddingVertical: 2,
         borderRadius: 999,
@@ -337,10 +337,10 @@ const styles = StyleSheet.create({
     weightBadgeText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#028802',
+        color: '#6200EA',
     },
     priceBadge: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         paddingHorizontal: theme.spacing.sm + 2,
         paddingVertical: theme.spacing.xs,
         borderRadius: theme.borderRadius.md,

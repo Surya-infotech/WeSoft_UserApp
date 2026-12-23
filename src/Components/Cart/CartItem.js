@@ -467,9 +467,9 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         gap: 5,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#EDE5FF',
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#C8B6FF',
         borderRadius: 999,
         paddingHorizontal: 10,
         paddingVertical: 6,
@@ -477,7 +477,7 @@ const styles = StyleSheet.create({
     weightPillText: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#028802',
+        color: '#6200EA',
     },
     weightDeleteButton: {
         padding: 6,
