@@ -1,0 +1,105 @@
+{
+  "expo": {
+    "name": "SavoryOps: Dine & Food Order",
+    "slug": "SavoryOpsUserApp",
+    "version": "4.0.8",
+    "orientation": "portrait",
+    "icon": "./assets/Main_Logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/Main_Logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF",
+      "dark": {
+        "image": "./assets/SplashLogo.png",
+        "backgroundColor": "#000000"
+      }
+    },
+    "ios": {
+      "jsEngine": "hermes",
+      "displayName": "SavoryOps: Dine & Food Order",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow SavoryOps to access your camera to scan table QR codes."
+      },
+      "statusBar": {
+        "style": "dark"
+      }
+    },
+    "android": {
+      "jsEngine": "hermes",
+      "displayName": "SavoryOps: Dine & Food Order",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Main_Logo.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "statusBar": {
+        "style": "dark",
+        "backgroundColor": "#FFFFFF"
+      },
+      "splash": {
+        "image": "./assets/Main_Logo.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF",
+        "dark": {
+          "image": "./assets/SplashLogo.png",
+          "backgroundColor": "#000000"
+        }
+      },
+      "blockedPermissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO"
+      ],
+      "package": "com.savoryops",
+      "googleServicesFile": "./google-services.json",
+      "label": "SavoryOps: Dine & Food Order"
+    },
+    "extra": {
+      "BACKEND_URL": "http://192.168.31.86:8081",
+      "eas": {
+        "projectId": "70a555fd-1cc0-4341-8421-368de9dfec28"
+      }
+    },
+    "permissions": [
+      "camera",
+      "mediaLibrary"
+    ],
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SavoryOps to access your camera to scan table QR codes."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "blockCheckForResources": true,
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-font",
+      "expo-image",
+      "expo-notifications",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/Main_Logo.png",
+          "dark": {
+            "image": "./assets/SplashLogo.png",
+            "backgroundColor": "#000000"
+          },
+          "imageWidth": 200
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+npm install -g expo-cli
+expo init project name
+npm install react-native-web
+npm install react-dom
+npm install @react-navigation/native
+npm install react-native-screens
+npm install react-native-safe-area-context
+npm install react-native-gesture-handler
+npm install react-native-reanimated
+npm install @react-navigation/stack
+npm install @react-native-async-storage/async-storage
+npm install react-native-vector-icons
+npm install @react-navigation/bottom-tabs
+npm install react-native-element-dropdown
+npm install libphonenumber-js
+npx expo install expo-image-picker
+npm install react-native-phone-number-input
+npx expo install expo-blur
+npm install react-native-shimmer-placeholder
+npm install react-native-raw-bottom-sheet
+npm i moment-timezone
+npx expo install expo-camera
+npx expo install expo-file-system
+npm install expo-print expo-sharing
+npm install @react-native-community/netinfo
+npx expo install expo-linear-gradient
+npm install crypto-js
+npx expo install @react-native-community/datetimepicker
+npm install -g @expo/ngrok
+npx expo install expo-image
+npm install country-state-city
+
+npm install -g eas-cli
+
+eas credentials
+eas build:configure
+eas build --platform android --profile preview
+eas build --platform android --profile development --local
+
+eas build --platform android --profile production --local
+
+eas build --platform android --profile production
+$env:EAS_SKIP_AUTO_FINGERPRINT=1; eas build --platform android --profile production --clear-cache
+
+"buildType": "app-bundle"
+
+"BACKEND_URL": "https://backend.savoryops.com",
+"BACKEND_URL": "http://192.168.31.86:8081",

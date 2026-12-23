@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166494710636",
+    "project_id": "savoryops-notification",
+    "storage_bucket": "savoryops-notification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166494710636:android:6977623fa2d80b8cf1e149",
+        "android_client_info": {
+          "package_name": "com.savoryops"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb9pJKsEJcIh9rLWjt6Rkox5aM20ZbK0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
