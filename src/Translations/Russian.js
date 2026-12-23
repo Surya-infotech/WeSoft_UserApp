@@ -391,7 +391,7 @@ export default {
   daysago: "${count} дн. назад",
   deleteallnotificationsconfirm: "Вы уверены, что хотите удалить все уведомления?",
   warning: "Предупреждение",
-  savoryopsupdate: "Обновление SavoryOps",
+  savoryopsupdate: "Обновление WeSoft",
   notavailable: "Н/Д",
   am: "ДП",
   pm: "ПП",

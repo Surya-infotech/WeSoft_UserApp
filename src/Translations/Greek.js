@@ -391,7 +391,7 @@ export default {
   daysago: "πριν ${count} ημ.",
   deleteallnotificationsconfirm: "Είστε βέβαιοι ότι θέλετε να διαγράψετε όλες τις ειδοποιήσεις;",
   warning: "Προειδοποίηση",
-  savoryopsupdate: "Ενημέρωση SavoryOps",
+  savoryopsupdate: "Ενημέρωση WeSoft",
   notavailable: "Μ/Δ",
   am: "ΠΜ",
   pm: "ΜΜ",

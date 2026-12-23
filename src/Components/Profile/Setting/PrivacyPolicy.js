@@ -61,7 +61,7 @@ const PrivacyPolicyScreen = () => {
                     </Text>
 
                     <Text style={styles.headerSubtitle}>
-                        SavoryOps is committed to uncompromising transparency, robust multi-tenant data isolation,
+                        WeSoft is committed to uncompromising transparency, robust multi-tenant data isolation,
                         secure passwordless authentication, and protecting diner privacy across our consumer dining and food ordering mobile application.
                     </Text>
 
@@ -96,7 +96,7 @@ const PrivacyPolicyScreen = () => {
 
                     <Text style={styles.paragraph}>
                         This Privacy Policy governs the collection, processing, storage, and protection of data within the{' '}
-                        <Text style={styles.boldText}>SavoryOps: Dine & Food Order</Text> mobile application (&ldquo;UserApp&rdquo;) operated by SavoryOps Technologies (&ldquo;SavoryOps&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
+                        <Text style={styles.boldText}>WeSoft: Dine & Food Order</Text> mobile application (&ldquo;UserApp&rdquo;) operated by WeSoft Technologies (&ldquo;WeSoft&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
                         <Text style={styles.linkText} onPress={handleWebsitePress}>https://savoryops.com</Text>.
                     </Text>
 
@@ -146,7 +146,7 @@ const PrivacyPolicyScreen = () => {
 
                     <View style={styles.subsectionCard}>
                         <View style={styles.subHeaderRow}>
-                            <Text style={styles.subsectionTitle}>A. SavoryOps as Data Controller</Text>
+                            <Text style={styles.subsectionTitle}>A. WeSoft as Data Controller</Text>
                             <View style={[styles.cardTag, { backgroundColor: '#E0F2FE' }]}>
                                 <Text style={[styles.cardTagText, { color: '#0369A1' }]}>Direct Account</Text>
                             </View>
@@ -164,7 +164,7 @@ const PrivacyPolicyScreen = () => {
                             </View>
                         </View>
                         <Text style={styles.subText}>
-                            When you place food orders at a participating restaurant, that restaurant is the Data Controller for order preparation, billing, and food fulfillment. SavoryOps processes this transactional data on behalf of the restaurant.
+                            When you place food orders at a participating restaurant, that restaurant is the Data Controller for order preparation, billing, and food fulfillment. WeSoft processes this transactional data on behalf of the restaurant.
                         </Text>
                     </View>
                 </View>
@@ -285,7 +285,7 @@ const PrivacyPolicyScreen = () => {
                     </View>
 
                     <Text style={styles.paragraph}>
-                        To eliminate password theft and account hijacking, SavoryOps uses a secure passwordless authentication system:
+                        To eliminate password theft and account hijacking, WeSoft uses a secure passwordless authentication system:
                     </Text>
 
                     <View style={styles.stepBox}>
@@ -374,7 +374,7 @@ const PrivacyPolicyScreen = () => {
                     </View>
 
                     <Text style={styles.paragraph}>
-                        SavoryOps utilizes encrypted WebSockets (WSS TLS 1.3) to deliver live order updates:
+                        WeSoft utilizes encrypted WebSockets (WSS TLS 1.3) to deliver live order updates:
                     </Text>
 
                     <View style={styles.bulletItem}>
@@ -623,7 +623,7 @@ const PrivacyPolicyScreen = () => {
                         </View>
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Headquarters</Text>
-                            <Text style={styles.contactValue}>SavoryOps Technologies</Text>
+                            <Text style={styles.contactValue}>WeSoft Technologies</Text>
                             <Text style={styles.contactNote}>Surat, Gujarat, India</Text>
                         </View>
                     </View>

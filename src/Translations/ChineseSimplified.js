@@ -391,7 +391,7 @@ export default {
   daysago: "${count}天前",
   deleteallnotificationsconfirm: "确定要删除所有通知吗？",
   warning: "警告",
-  savoryopsupdate: "SavoryOps 更新",
+  savoryopsupdate: "WeSoft 更新",
   notavailable: "暂无",
   am: "上午",
   pm: "下午",

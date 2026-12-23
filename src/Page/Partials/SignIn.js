@@ -149,7 +149,7 @@ const SignIn = () => {
             const appVersion = Constants?.expoConfig?.version;
 
             const deviceName = brand || modelName || rawDeviceName || `${brand} Device`;
-            const browserdetails = `SavoryOps User App v${appVersion}`.trim();
+            const browserdetails = `WeSoft User App v${appVersion}`.trim();
 
             return {
                 device: deviceName,
@@ -159,7 +159,7 @@ const SignIn = () => {
             const os = Platform.OS === 'ios' ? 'iOS' : 'Android';
             return {
                 device: `${os} Device`,
-                browserdetails: 'SavoryOps User App v3.1.8',
+                browserdetails: 'WeSoft User App v3.1.8',
             };
         }
     };

@@ -391,7 +391,7 @@ export default {
   daysago: "${count} g önce",
   deleteallnotificationsconfirm: "Tüm bildirimleri silmek istediğinize emin misiniz?",
   warning: "Uyarı",
-  savoryopsupdate: "SavoryOps Güncellemesi",
+  savoryopsupdate: "WeSoft Güncellemesi",
   notavailable: "Yok",
   am: "ÖÖ",
   pm: "ÖS",

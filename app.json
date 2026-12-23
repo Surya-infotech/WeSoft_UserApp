@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "SavoryOps: Dine & Food Order",
+    "name": "WeSoft: Dine & Food Order",
     "slug": "SavoryOpsUserApp",
     "version": "4.0.8",
     "orientation": "portrait",
@@ -18,10 +18,10 @@
     },
     "ios": {
       "jsEngine": "hermes",
-      "displayName": "SavoryOps: Dine & Food Order",
+      "displayName": "WeSoft: Dine & Food Order",
       "supportsTablet": true,
       "infoPlist": {
-        "NSCameraUsageDescription": "Allow SavoryOps to access your camera to scan table QR codes."
+        "NSCameraUsageDescription": "Allow WeSoft to access your camera to scan table QR codes."
       },
       "statusBar": {
         "style": "dark"
@@ -29,7 +29,7 @@
     },
     "android": {
       "jsEngine": "hermes",
-      "displayName": "SavoryOps: Dine & Food Order",
+      "displayName": "WeSoft: Dine & Food Order",
       "usesCleartextTraffic": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/Main_Logo.png",
@@ -54,7 +54,7 @@
       ],
       "package": "com.savoryops",
       "googleServicesFile": "./google-services.json",
-      "label": "SavoryOps: Dine & Food Order"
+      "label": "WeSoft: Dine & Food Order"
     },
     "extra": {
       "BACKEND_URL": "http://192.168.31.86:8081",
@@ -71,7 +71,7 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "Allow SavoryOps to access your camera to scan table QR codes."
+          "cameraPermission": "Allow WeSoft to access your camera to scan table QR codes."
         }
       ],
       [
