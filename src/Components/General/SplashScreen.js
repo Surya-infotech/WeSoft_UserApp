@@ -70,7 +70,7 @@ const styles = StyleSheet.create({
   appName: {
     fontSize: 28,
     fontWeight: 'bold',
-    color: 'green',
+    color: '#6200EA',
     marginTop: 20,
     letterSpacing: 1,
   },

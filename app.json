@@ -33,7 +33,7 @@
       "usesCleartextTraffic": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/Main_Logo.png",
-        "backgroundColor": "#FFFFFF"
+        "backgroundColor": "#6200EA"
       },
       "statusBar": {
         "style": "dark",
@@ -45,7 +45,7 @@
         "backgroundColor": "#FFFFFF",
         "dark": {
           "image": "./assets/SplashLogo.png",
-          "backgroundColor": "#000000"
+          "backgroundColor": "#100B29"
         }
       },
       "blockedPermissions": [
@@ -94,7 +94,7 @@
           "image": "./assets/Main_Logo.png",
           "dark": {
             "image": "./assets/SplashLogo.png",
-            "backgroundColor": "#000000"
+            "backgroundColor": "#100B29"
           },
           "imageWidth": 200
         }
