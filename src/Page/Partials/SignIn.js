@@ -159,7 +159,7 @@ const SignIn = () => {
             const os = Platform.OS === 'ios' ? 'iOS' : 'Android';
             return {
                 device: `${os} Device`,
-                browserdetails: 'WeSoft User App v3.1.8',
+                browserdetails: 'WeSoft User App v1.0.0',
             };
         }
     };

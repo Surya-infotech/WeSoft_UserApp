@@ -2,7 +2,7 @@
   "expo": {
     "name": "WeSoft: Dine & Food Order",
     "slug": "SavoryOpsUserApp",
-    "version": "4.0.8",
+    "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/Main_Logo.png",
     "userInterfaceStyle": "light",
