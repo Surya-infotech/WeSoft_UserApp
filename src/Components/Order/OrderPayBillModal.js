@@ -1478,7 +1478,7 @@ const styles = StyleSheet.create({
         borderColor: '#E2E8F0',
         gap: 8,
     },
-    methodCardSelected: { borderColor: '#6200EA', backgroundColor: '#F0FDF4' },
+    methodCardSelected: { borderColor: '#6200EA', backgroundColor: '#EDE5FF' },
     methodIconWrap: {
         width: 28,
         height: 28,

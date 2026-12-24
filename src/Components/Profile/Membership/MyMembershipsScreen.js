@@ -407,7 +407,7 @@ const MyMembershipsScreen = () => {
                   {/* 2. Plan & Business Brand Row */}
                   <View style={styles.brandRow}>
                     <LinearGradient
-                      colors={['rgba(2, 136, 2, 0.1)', 'rgba(34, 197, 94, 0.15)']}
+                      colors={['rgba(98, 0, 234, 0.1)', 'rgba(167, 139, 250, 0.15)']}
                       style={styles.avatarBox}
                     >
                       <MaterialIcons
@@ -543,7 +543,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 12,
-    backgroundColor: '#e8f5e9',
+    backgroundColor: '#EDE5FF',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: 8,
@@ -713,7 +713,7 @@ const styles = StyleSheet.create({
     height: 44,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: 'rgba(2, 136, 2, 0.15)',
+    borderColor: 'rgba(98, 0, 234, 0.15)',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -752,9 +752,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 999,
-    backgroundColor: 'rgba(2, 136, 2, 0.08)',
+    backgroundColor: 'rgba(98, 0, 234, 0.08)',
     borderWidth: 1,
-    borderColor: 'rgba(2, 136, 2, 0.2)',
+    borderColor: 'rgba(98, 0, 234, 0.2)',
   },
   paymentBadgeText: {
     fontSize: 12,
@@ -819,7 +819,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: '#BBF7D0',
+    borderColor: '#C8B6FF',
     backgroundColor: '#FFFFFF',
   },
   emptyContainer: {
@@ -833,7 +833,7 @@ const styles = StyleSheet.create({
     width: 82,
     height: 82,
     borderRadius: 41,
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#EDE5FF',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 14,

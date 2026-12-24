@@ -330,7 +330,7 @@ const MembershipCheckoutModal = ({
 
             {isQueueMode && activeMembership?.endDate ? (
               <View style={[styles.checkoutQueueNotice, styles.checkoutQueueNoticeTeal]}>
-                <MaterialIcons name="schedule" size={16} color="#0F766E" />
+                <MaterialIcons name="schedule" size={16} color="#4B00B5" />
                 <Text style={styles.checkoutQueueNoticeTealText}>
                   {getTranslation('queuedmembershipnotice', {
                     date: formatMembershipDateValue(activeMembership.endDate, activeMembership.endDateFormatted),
@@ -554,24 +554,24 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   checkoutQueueNoticeTeal: {
-    backgroundColor: '#F0FDFA',
-    borderColor: '#99F6E4',
+    backgroundColor: '#EDE5FF',
+    borderColor: '#C8B6FF',
   },
   checkoutQueueNoticeTealText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0F766E',
+    color: '#4B00B5',
     fontWeight: '600',
     lineHeight: 18,
   },
   checkoutQueueNoticeGreen: {
-    backgroundColor: '#F0FDF4',
-    borderColor: '#BBF7D0',
+    backgroundColor: '#EDE5FF',
+    borderColor: '#C8B6FF',
   },
   checkoutQueueNoticeGreenText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#166534',
+    color: '#4B00B5',
     fontWeight: '600',
     lineHeight: 18,
   },

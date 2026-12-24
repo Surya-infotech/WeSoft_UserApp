@@ -1121,7 +1121,7 @@ const HomeScreen = () => {
                   }
                   style={[
                     styles.membershipBanner,
-                    { backgroundColor: activeHomeMembership?.planSnapshot?.badgeColor || '#0F766E' },
+                    { backgroundColor: activeHomeMembership?.planSnapshot?.badgeColor || '#6200EA' },
                   ]}
                 >
                   <View style={styles.membershipBannerLeft}>

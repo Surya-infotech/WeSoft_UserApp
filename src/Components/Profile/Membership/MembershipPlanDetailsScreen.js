@@ -397,7 +397,7 @@ const styles = StyleSheet.create({
     color: '#15803D',
   },
   planQueuedChip: {
-    backgroundColor: '#CCFBF1',
+    backgroundColor: '#EDE5FF',
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 999,
@@ -405,7 +405,7 @@ const styles = StyleSheet.create({
   planQueuedChipText: {
     fontSize: 11.5,
     fontWeight: '700',
-    color: '#0F766E',
+    color: '#4B00B5',
   },
   heroCard: {
     backgroundColor: '#F8FAFC',

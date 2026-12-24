@@ -272,7 +272,7 @@ const MembershipCardScreen = () => {
 
                 {scheduledMembership ? (
                   <View style={styles.statusBannerQueuedRow}>
-                    <MaterialIcons name="schedule" size={14} color="#0F766E" style={styles.scheduleIcon} />
+                    <MaterialIcons name="schedule" size={14} color="#4B00B5" style={styles.scheduleIcon} />
                     <Text style={styles.statusBannerQueuedText}>
                       {getTranslation('queuednext')}:{' '}
                       <Text style={styles.statusBannerQueuedBold}>
@@ -402,7 +402,7 @@ const MembershipCardScreen = () => {
                 ]}
               >
                 <LinearGradient
-                  colors={[accentColor, '#22C55E']}
+                  colors={[accentColor, '#A78BFA']}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
                   style={styles.planAccentBar}
@@ -676,9 +676,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 9,
     paddingVertical: 3,
     borderRadius: 999,
-    backgroundColor: 'rgba(2, 136, 2, 0.1)',
+    backgroundColor: 'rgba(98, 0, 234, 0.1)',
     borderWidth: 1,
-    borderColor: 'rgba(2, 136, 2, 0.22)',
+    borderColor: 'rgba(98, 0, 234, 0.22)',
   },
   planCurrentChipText: {
     fontSize: 11.5,
@@ -791,7 +791,7 @@ const styles = StyleSheet.create({
     width: 20,
     height: 20,
     borderRadius: 10,
-    backgroundColor: 'rgba(2, 136, 2, 0.1)',
+    backgroundColor: 'rgba(98, 0, 234, 0.1)',
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 1,
@@ -816,8 +816,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: '#BBF7D0',
-    backgroundColor: '#F0FDF4',
+    borderColor: '#C8B6FF',
+    backgroundColor: '#EDE5FF',
   },
   viewDetailsText: {
     color: '#6200EA',
@@ -877,7 +877,7 @@ const styles = StyleSheet.create({
     width: 88,
     height: 88,
     borderRadius: 44,
-    backgroundColor: 'rgba(2, 136, 2, 0.1)',
+    backgroundColor: 'rgba(98, 0, 234, 0.1)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 20,
@@ -971,13 +971,13 @@ const styles = StyleSheet.create({
   statusBannerQueuedText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0F766E',
+    color: '#4B00B5',
     fontWeight: '600',
     lineHeight: 18,
   },
   statusBannerQueuedBold: {
     fontWeight: '800',
-    color: '#115E59',
+    color: '#370088',
   },
   statusBannerFooter: {
     flexDirection: 'row',
@@ -1021,16 +1021,16 @@ const styles = StyleSheet.create({
     color: '#6200EA',
   },
   planCardQueued: {
-    borderColor: '#0F766E',
+    borderColor: '#6200EA',
   },
   planQueuedChip: {
-    backgroundColor: '#CCFBF1',
+    backgroundColor: '#EDE5FF',
     paddingHorizontal: 9,
     paddingVertical: 4,
     borderRadius: 999,
   },
   planQueuedChipText: {
-    color: '#0F766E',
+    color: '#4B00B5',
     fontSize: 11,
     fontWeight: '700',
   },

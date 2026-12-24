@@ -132,12 +132,12 @@ const styles = StyleSheet.create({
         paddingHorizontal: 8,
         paddingVertical: 2,
         borderRadius: 999,
-        backgroundColor: "#0D94881F",
+        backgroundColor: "#EDE5FF",
     },
     paymentProviderPillText: {
         fontSize: 11,
         fontWeight: theme.fontWeights.bold,
-        color: "#0F766E",
+        color: "#4B00B5",
     },
     paymentTxnRefText: {
         marginTop: 2,

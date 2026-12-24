@@ -532,8 +532,8 @@ const OrderDetail = () => {
 
                     {order.paymentmethod ? (
                         <View style={styles.infoRow}>
-                            <LinearGradient colors={["#0D948820", "#0D948810"]} style={styles.infoIconContainer}>
-                                <MaterialIcons name="payments" size={20} color="#0D9488" />
+                            <LinearGradient colors={["#6200EA20", "#6200EA10"]} style={styles.infoIconContainer}>
+                                <MaterialIcons name="payments" size={20} color="#6200EA" />
                             </LinearGradient>
                             <View style={styles.paymentMethodDetailsWrap}>
                                 <View style={styles.paymentMethodTopRow}>
@@ -579,7 +579,7 @@ const OrderDetail = () => {
                             )}
                         </View>
                         <View style={styles.sectionContainer}>
-                            <LinearGradient colors={["#4ECDC420", "#4ECDC410"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.cardTopAccent} />
+                            <LinearGradient colors={["#6200EA20", "#6200EA10"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.cardTopAccent} />
                             {order.areatabledetails
                                 .filter((area) => Array.isArray(area?.tables) && area.tables.length > 0)
                                 .map((area, areaIndex, filtered) => {
@@ -589,8 +589,8 @@ const OrderDetail = () => {
                                             key={area._id || area.areaid || areaIndex}
                                             style={[styles.tableDetailRow, areaIndex === filtered.length - 1 && styles.tableDetailRowLast]}
                                         >
-                                            <LinearGradient colors={["#4ECDC420", "#4ECDC410"]} style={styles.tableDetailIconContainer}>
-                                                <MaterialIcons name="table-bar" size={20} color="#4ECDC4" />
+                                            <LinearGradient colors={["#6200EA20", "#6200EA10"]} style={styles.tableDetailIconContainer}>
+                                                <MaterialIcons name="table-bar" size={20} color="#6200EA" />
                                             </LinearGradient>
                                             <View style={styles.tableDetailTextContainer}>
                                                 <Text style={styles.tableDetailArea}>{area.areaname}</Text>

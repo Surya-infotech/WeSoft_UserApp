@@ -327,7 +327,7 @@ const BranchDetails = () => {
                                     style={styles.membershipTouch}
                                 >
                                     <LinearGradient
-                                        colors={['#0F766E', '#0D9488']}
+                                        colors={['#4B00B5', '#6200EA']}
                                         start={{ x: 0, y: 0 }}
                                         end={{ x: 1, y: 0 }}
                                         style={styles.membershipBanner}
@@ -1093,7 +1093,7 @@ const styles = StyleSheet.create({
         fontSize: theme.fontSizes.base,
     },
     membershipSub: {
-        color: '#CCFBF1',
+        color: '#EDE5FF',
         fontSize: theme.fontSizes.xs + 1,
         marginTop: 2,
     },

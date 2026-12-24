@@ -426,10 +426,10 @@ const TableReservationDetails = () => {
                             {reservation.tableno && (
                                 <View style={[styles.detailRow, styles.detailRowPaired]}>
                                     <LinearGradient
-                                        colors={['#4ECDC420', '#4ECDC410']}
+                                        colors={['#6200EA20', '#6200EA10']}
                                         style={styles.detailIconContainer}
                                     >
-                                        <MaterialIcons name="table-restaurant" size={20} color="#4ECDC4" />
+                                        <MaterialIcons name="table-restaurant" size={20} color="#6200EA" />
                                     </LinearGradient>
                                     <View style={styles.detailContent}>
                                         <Text style={styles.detailValue}>

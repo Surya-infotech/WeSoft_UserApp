@@ -277,7 +277,7 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: 8,
@@ -410,7 +410,7 @@ const styles = StyleSheet.create({
         marginBottom: 2,
     },
     selectedText: {
-        color: "#2d5016",
+        color: "#4B00B5",
         fontWeight: "800",
     },
     arrowContainer: {

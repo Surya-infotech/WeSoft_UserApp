@@ -343,7 +343,7 @@ const CouponSection = ({
                                                         <Text style={styles.codeChipText}>{item.couponcode}</Text>
                                                     </View>
                                                     {String(item.eligibility || '').toLowerCase() === 'members_only' && (
-                                                        <View style={[styles.codeChip, { backgroundColor: '#0D9488' }]}>
+                                                        <View style={[styles.codeChip, { backgroundColor: '#6200EA' }]}>
                                                             <Text style={[styles.codeChipText, { color: '#FFFFFF', fontSize: 10 }]}>{getTranslation('membersonly')}</Text>
                                                         </View>
                                                     )}

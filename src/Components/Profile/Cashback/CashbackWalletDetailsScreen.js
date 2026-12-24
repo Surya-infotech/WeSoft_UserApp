@@ -128,7 +128,7 @@ const CashbackWalletDetailsScreen = () => {
                 )}
             >
                 <LinearGradient
-                    colors={['#0F766E', '#0D9488']}
+                    colors={['#4B00B5', '#6200EA']}
                     start={{ x: 0, y: 0 }}
                     end={{ x: 1, y: 1 }}
                     style={styles.heroCard}
@@ -208,7 +208,7 @@ const CashbackWalletDetailsScreen = () => {
                                 style={styles.ledgerItem}
                             >
                                 <LinearGradient
-                                    colors={['#0EA5E9', '#0D9488']}
+                                    colors={['#6200EA', '#A78BFA']}
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 0 }}
                                     style={styles.cardTopAccent}
@@ -287,7 +287,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: 18,
         elevation: 4,
-        shadowColor: '#0F766E',
+        shadowColor: '#4B00B5',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.25,
         shadowRadius: 8,

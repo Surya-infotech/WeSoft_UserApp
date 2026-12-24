@@ -1484,7 +1484,7 @@ const styles = StyleSheet.create({
     },
     paymentOptionCardSelected: {
         borderColor: '#6200EA',
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#EDE5FF',
     },
     paymentOptionIconWrap: {
         width: 44,
@@ -1502,7 +1502,7 @@ const styles = StyleSheet.create({
     },
     paymentGatewayIconWrapSelected: {
         backgroundColor: '#FFFFFF',
-        borderColor: 'rgba(2, 136, 2, 0.25)',
+        borderColor: 'rgba(98, 0, 234, 0.25)',
     },
     gatewayLogoImage: {
         width: 22,

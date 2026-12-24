@@ -381,11 +381,11 @@ const styles = StyleSheet.create({
         width: 40,
         height: 40,
         borderRadius: 20,
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: theme.spacing.md + 2,
-        shadowColor: theme.colors.success,
+        shadowColor: theme.colors.primary,
         shadowOffset: {
             width: 0,
             height: 2,
@@ -449,7 +449,7 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#EDE5FF',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: 8,
@@ -582,7 +582,7 @@ const styles = StyleSheet.create({
         lineHeight: 22,
     },
     selectedText: {
-        color: "#2d5016",
+        color: "#4B00B5",
         fontWeight: "800",
     },
     addressRow: {

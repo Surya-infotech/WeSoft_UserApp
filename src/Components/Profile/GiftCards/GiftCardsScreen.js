@@ -118,8 +118,8 @@ const GiftCardsScreen = () => {
                             style={styles.cardTopAccent}
                         />
                         <View style={styles.emptyContainer}>
-                            <LinearGradient colors={['#EAF7ED', '#D4F0DC']} style={styles.emptyIconCircle}>
-                                <MaterialIcons name="card-giftcard" size={42} color={theme.colors.success} />
+                            <LinearGradient colors={['#EDE5FF', '#C8B6FF']} style={styles.emptyIconCircle}>
+                                <MaterialIcons name="card-giftcard" size={42} color={theme.colors.primary} />
                             </LinearGradient>
                             <Text style={styles.emptyTitle}>{getTranslation('gcnogiftcardsfound')}</Text>
                             <Text style={styles.emptyDescText}>{getTranslation('gcnogiftcardsdesc')}</Text>

@@ -1163,7 +1163,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'space-between',
-        backgroundColor: '#0F766E',
+        backgroundColor: '#6200EA',
         borderRadius: 14,
         padding: 14,
         marginBottom: 14,
@@ -1183,7 +1183,7 @@ const styles = StyleSheet.create({
         fontSize: 14.5,
     },
     vipBannerSub: {
-        color: '#CCFBF1',
+        color: '#EDE5FF',
         fontSize: 12,
         marginTop: 1,
     },

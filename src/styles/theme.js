@@ -23,11 +23,11 @@ const theme = {
         textDark: '#1A1A1A',
         
         // Accent Colors
-        accent: '#28a745',
-        accentDark: '#218838',
+        accent: '#6200EA',
+        accentDark: '#4B00B5',
         
         // Status Colors
-        success: '#28a745',
+        success: '#16794B',
         error: '#dc3545',
         warning: '#ffc107',
         

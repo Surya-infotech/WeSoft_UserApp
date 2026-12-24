@@ -452,7 +452,7 @@ const styles = StyleSheet.create({
     priceText: {
         fontSize: 14,
         fontWeight: '700',
-        color: '#2d5016',
+        color: '#6200EA',
         marginTop: 4,
     },
     arrowContainer: {

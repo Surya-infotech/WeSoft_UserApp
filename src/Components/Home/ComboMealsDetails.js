@@ -244,7 +244,7 @@ const ComboMealsDetails = () => {
                 <View style={styles.contentContainer}>
                     <View style={styles.detailsCard}>
                         <LinearGradient
-                            colors={['#28a745', '#20c997']}
+                            colors={['#6200EA', '#A78BFA']}
                             start={{ x: 0, y: 0 }}
                             end={{ x: 1, y: 0 }}
                             style={styles.cardAccentBar}
@@ -282,7 +282,7 @@ const ComboMealsDetails = () => {
                     {items.length > 0 && (
                         <View style={styles.detailsCard}>
                             <LinearGradient
-                                colors={['#28a745', '#20c997']}
+                                colors={['#6200EA', '#A78BFA']}
                                 start={{ x: 0, y: 0 }}
                                 end={{ x: 1, y: 0 }}
                                 style={styles.cardAccentBar}
@@ -312,12 +312,12 @@ const ComboMealsDetails = () => {
                                                 ]}
                                             >
                                                 <View style={styles.itemRowLeft}>
-                                                    <MaterialIcons name="check-circle" size={20} color="#28a745" style={styles.itemCheckIcon} />
+                                                    <MaterialIcons name="check-circle" size={20} color="#6200EA" style={styles.itemCheckIcon} />
                                                     <Text style={styles.addonName}>{itemName}</Text>
                                                 </View>
                                                 {isItemUnlimited ? (
                                                     <View style={styles.unlimitedPill}>
-                                                        <MaterialIcons name="all-inclusive" size={18} color="#28a745" />
+                                                        <MaterialIcons name="all-inclusive" size={18} color="#6200EA" />
                                                     </View>
                                                 ) : qty != null && qty !== '' ? (
                                                     <View style={styles.qtyBadge}>
@@ -338,7 +338,7 @@ const ComboMealsDetails = () => {
                         return (
                             <View style={styles.addonsSection}>
                                 <LinearGradient
-                                    colors={['#28a745', '#20c997']}
+                                    colors={['#6200EA', '#A78BFA']}
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 0 }}
                                     style={styles.cardAccentBar}
@@ -376,7 +376,7 @@ const ComboMealsDetails = () => {
                                                     <MaterialIcons
                                                         name={isSelected ? "check-circle" : "add-circle-outline"}
                                                         size={24}
-                                                        color={isSelected ? "#28a745" : "#ddd"}
+                                                        color={isSelected ? "#6200EA" : "#ddd"}
                                                     />
                                                 </TouchableOpacity>
                                             );
@@ -397,7 +397,7 @@ const ComboMealsDetails = () => {
                     disabled={isAddingToCart || !isAvailable}
                 >
                     <LinearGradient
-                        colors={!isAvailable ? ['#9e9e9e', '#757575'] : ['#28a745', '#20883a']}
+                        colors={!isAvailable ? ['#9e9e9e', '#757575'] : ['#6200EA', '#4B00B5']}
                         style={styles.addButtonGradient}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 0 }}
@@ -613,7 +613,7 @@ const styles = StyleSheet.create({
         width: 32,
         height: 32,
         borderRadius: 8,
-        backgroundColor: '#28a745',
+        backgroundColor: '#6200EA',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -638,7 +638,7 @@ const styles = StyleSheet.create({
         padding: 12,
         borderRadius: 10,
         borderLeftWidth: 3,
-        borderLeftColor: '#28a745',
+        borderLeftColor: '#6200EA',
     },
     addonsSectionHeader: {
         flexDirection: 'row',
@@ -653,10 +653,10 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#28a745',
+        backgroundColor: '#6200EA',
         justifyContent: 'center',
         alignItems: 'center',
-        shadowColor: '#28a745',
+        shadowColor: '#6200EA',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.3,
         shadowRadius: 4,
@@ -707,26 +707,26 @@ const styles = StyleSheet.create({
         marginRight: 10,
     },
     qtyBadge: {
-        backgroundColor: 'rgba(40, 167, 69, 0.1)',
+        backgroundColor: 'rgba(98, 0, 234, 0.1)',
         paddingHorizontal: 10,
         paddingVertical: 4,
         borderRadius: 8,
         borderWidth: 1,
-        borderColor: 'rgba(40, 167, 69, 0.25)',
+        borderColor: 'rgba(98, 0, 234, 0.25)',
     },
     qtyText: {
         fontSize: 13,
         fontWeight: '800',
-        color: '#28a745',
+        color: '#6200EA',
         letterSpacing: 0.5,
     },
     unlimitedPill: {
-        backgroundColor: 'rgba(40, 167, 69, 0.1)',
+        backgroundColor: 'rgba(98, 0, 234, 0.1)',
         paddingHorizontal: 8,
         paddingVertical: 4,
         borderRadius: 8,
         borderWidth: 1,
-        borderColor: 'rgba(40, 167, 69, 0.25)',
+        borderColor: 'rgba(98, 0, 234, 0.25)',
         alignItems: 'center',
         justifyContent: 'center',
     },
@@ -742,7 +742,7 @@ const styles = StyleSheet.create({
     },
     addonPrice: {
         fontSize: 13,
-        color: '#28a745',
+        color: '#6200EA',
         fontWeight: '800',
     },
     bottomButtonWrapper: {
@@ -764,7 +764,7 @@ const styles = StyleSheet.create({
     addButton: {
         borderRadius: 16,
         overflow: 'hidden',
-        shadowColor: '#28a745',
+        shadowColor: '#6200EA',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.3,
         shadowRadius: 8,

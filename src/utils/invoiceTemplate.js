@@ -205,7 +205,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         }
         .header { 
             text-align: center; 
-            border-bottom: 2px solid #28a745; 
+            border-bottom: 2px solid #6200EA; 
             padding-bottom: 10px; 
             margin-bottom: 15px;
             background-color: white;
@@ -227,7 +227,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             margin: 0 95px;
         }
         .header h1 {
-            color: #28a745;
+            color: #6200EA;
             margin: 0 0 5px 0;
             font-size: 20px;
         }
@@ -257,7 +257,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             min-width: 0;
         }
         .info-card h3 {
-            color: #28a745;
+            color: #6200EA;
             border-bottom: 1px solid #eee;
             padding-bottom: 5px;
             margin: 0 0 10px 0;
@@ -327,7 +327,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             text-align: right !important;
         }
         .items-table th { 
-            background-color: #28a745; 
+            background-color: #6200EA; 
             color: white;
             font-weight: bold;
             font-size: 11px;
@@ -349,7 +349,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
         }
         .summary h3 {
-            color: #28a745;
+            color: #6200EA;
             border-bottom: 1px solid #eee;
             padding-bottom: 5px;
             margin: 0 0 10px 0;
@@ -365,10 +365,10 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         .total-row { 
             font-weight: bold; 
             font-size: 14px; 
-            border-top: 2px solid #28a745; 
+            border-top: 2px solid #6200EA; 
             padding-top: 8px;
             margin-top: 8px;
-            color: #28a745;
+            color: #6200EA;
         }
         .cancelled-section-title {
             color: #dc2626;
@@ -467,7 +467,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             font-weight: bold;
             font-size: 13px;
             color: #1e293b;
-            border-top: 2px solid #28a745;
+            border-top: 2px solid #6200EA;
             padding-top: 6px;
             margin-top: 6px;
         }
@@ -550,7 +550,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
                 </div>
                 ${tableDetailsHTML ? `
                 <div style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #eee;">
-                    <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #28a745;">${getTranslation("tabledetails")}</span></div>
+                    <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #6200EA;">${getTranslation("tabledetails")}</span></div>
                     ${tableDetailsHTML}
                 </div>
                 ` : ''}
@@ -581,7 +581,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         </div>
     </div>
 
-    <h3 style="color: #28a745; margin: 0 0 10px 0; font-size: 14px;">${getTranslation("itemordered")}</h3>
+    <h3 style="color: #6200EA; margin: 0 0 10px 0; font-size: 14px;">${getTranslation("itemordered")}</h3>
     <table class="items-table">
         <thead>
             <tr>
