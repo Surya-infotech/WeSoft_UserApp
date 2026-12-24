@@ -470,7 +470,7 @@ const OrderDetail = () => {
                         refreshing={refreshing}
                         onRefresh={onRefresh}
                         tintColor={theme.colors.primary}
-                        colors={[theme.colors.primary, theme.colors.success]}
+                        colors={[theme.colors.primary, theme.colors.primaryLight]}
                         progressBackgroundColor="#ffffff"
                     />
                 }
@@ -609,7 +609,7 @@ const OrderDetail = () => {
                             <Text style={styles.sectionTitle}>{getTranslation("locationdetails")}</Text>
                         </View>
                         <View style={styles.sectionContainer}>
-                            <LinearGradient colors={["#4CAF5020", "#4CAF5010"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.cardTopAccent} />
+                            <LinearGradient colors={["#6200EA20", "#6200EA10"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.cardTopAccent} />
                             <View style={[styles.tableDetailRow, styles.tableDetailRowLast]}>
                                 <LinearGradient colors={[theme.colors.primary + "20", theme.colors.primary + "10"]} style={styles.tableDetailIconContainer}>
                                     <MaterialIcons name={getLocationAddressTypeIcon(locationDetails.addresstype)} size={20} color={theme.colors.primary} />

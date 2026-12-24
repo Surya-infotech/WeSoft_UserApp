@@ -365,7 +365,7 @@ const RewardRedeemSection = ({
                                     <MaterialIcons
                                         name={effectiveBlocked ? 'lock-outline' : 'stars'}
                                         size={20}
-                                        color={effectiveBlocked ? '#64748B' : theme.colors.success}
+                                        color={effectiveBlocked ? '#64748B' : theme.colors.primary}
                                     />
                                 </LinearGradient>
                                 <View style={styles.entryTextCol}>
@@ -384,7 +384,7 @@ const RewardRedeemSection = ({
                             {!effectiveBlocked && (
                                 <View style={styles.redeemPill}>
                                     <Text style={styles.redeemPillText}>{getTranslation('apply')}</Text>
-                                    <MaterialIcons name="chevron-right" size={18} color={theme.colors.success} />
+                                    <MaterialIcons name="chevron-right" size={18} color={theme.colors.primary} />
                                 </View>
                             )}
                         </View>
@@ -393,7 +393,7 @@ const RewardRedeemSection = ({
                             <View style={styles.detailsStrip}>
                                 <View style={styles.detailLine}>
                                     <View style={styles.detailLeft}>
-                                        <MaterialIcons name="local-offer" size={14} color={theme.colors.success} />
+                                        <MaterialIcons name="local-offer" size={14} color={theme.colors.primary} />
                                         <Text style={styles.detailLabel}>
                                             {getTranslation('loyaltypointsperdiscountunit')}
                                         </Text>
@@ -434,8 +434,8 @@ const RewardRedeemSection = ({
                     <View style={styles.modalSheet}>
                         <View style={styles.modalHead}>
                             <View style={styles.modalHeadLeft}>
-                                <LinearGradient colors={['#E8F5E9', '#C8E6C9']} style={styles.modalIconBox}>
-                                    <MaterialIcons name="stars" size={20} color={theme.colors.success} />
+                                <LinearGradient colors={['#EDE5FF', '#C8B6FF']} style={styles.modalIconBox}>
+                                    <MaterialIcons name="stars" size={20} color={theme.colors.primary} />
                                 </LinearGradient>
                                 <View style={styles.modalHeadTextWrap}>
                                     <Text style={styles.modalTitle}>{getTranslation('loyaltyredeempoints')}</Text>
@@ -474,7 +474,7 @@ const RewardRedeemSection = ({
                             <View style={styles.pointsTabBody}>
                                 {hasConversionRate && (
                                     <View style={styles.rateBanner}>
-                                        <MaterialIcons name="local-offer" size={15} color={theme.colors.success} />
+                                        <MaterialIcons name="local-offer" size={15} color={theme.colors.primary} />
                                         <Text style={styles.rateBannerText}>
                                             {program.pointsPerDiscountUnit} {getTranslation('loyaltypointsabbr')} ={' '}
                                             {formatPrice(program.discountValuePerUnit)}
@@ -647,7 +647,7 @@ const styles = StyleSheet.create({
     },
     entryPointsStrong: {
         fontWeight: theme.fontWeights.extrabold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     entryPointsBlocked: {
         color: '#64748B',
@@ -655,7 +655,7 @@ const styles = StyleSheet.create({
     redeemPill: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#EAF7ED',
+        backgroundColor: '#EDE5FF',
         borderRadius: 16,
         paddingLeft: 10,
         paddingRight: 4,
@@ -664,7 +664,7 @@ const styles = StyleSheet.create({
     redeemPillText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     detailsStrip: {
         backgroundColor: '#F8FAFC',
@@ -884,7 +884,7 @@ const styles = StyleSheet.create({
     },
     modalSubStrong: {
         fontWeight: theme.fontWeights.bold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     modalCloseBtn: {
         width: 34,
@@ -902,9 +902,9 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         justifyContent: 'center',
         gap: 6,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#EDE5FF',
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#C8B6FF',
         borderRadius: theme.borderRadius.md,
         paddingVertical: 7,
         paddingHorizontal: 10,
@@ -912,7 +912,7 @@ const styles = StyleSheet.create({
     rateBannerText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
-        color: '#166534',
+        color: '#4B00B5',
     },
     stepperCard: {
         flexDirection: 'row',
@@ -962,8 +962,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#FFFFFF',
     },
     presetChipActive: {
-        borderColor: theme.colors.success,
-        backgroundColor: '#EAF7ED',
+        borderColor: theme.colors.primary,
+        backgroundColor: '#EDE5FF',
     },
     presetText: {
         fontSize: theme.fontSizes.xs,
@@ -971,7 +971,7 @@ const styles = StyleSheet.create({
         color: '#475569',
     },
     presetTextActive: {
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     modalSummaryCard: {
         backgroundColor: '#F8FAFC',
@@ -1030,7 +1030,7 @@ const styles = StyleSheet.create({
     },
     emptyHint: {
         textAlign: 'center',
-        color: theme.colors.success,
+        color: theme.colors.primary,
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
     },

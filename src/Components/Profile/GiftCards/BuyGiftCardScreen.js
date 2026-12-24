@@ -259,7 +259,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                                     colors={['#EDE5FF', '#C8B6FF']}
                                     style={styles.sectionIconBox}
                                 >
-                                    <MaterialIcons name="payments" size={18} color={theme.colors.success} />
+                                    <MaterialIcons name="payments" size={18} color={theme.colors.primary} />
                                 </LinearGradient>
                                 <Text style={styles.sectionTitle}>{getTranslation('amount')}</Text>
                             </View>
@@ -324,7 +324,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                                     colors={['#EDE5FF', '#C8B6FF']}
                                     style={styles.sectionIconBox}
                                 >
-                                    <MaterialIcons name="account-balance-wallet" size={18} color={theme.colors.success} />
+                                    <MaterialIcons name="account-balance-wallet" size={18} color={theme.colors.primary} />
                                 </LinearGradient>
                                 <Text style={styles.sectionTitle}>{getTranslation('paymentmethod')}</Text>
                             </View>
@@ -346,7 +346,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                                             <MaterialIcons
                                                 name={isSelected ? 'check-circle' : 'radio-button-unchecked'}
                                                 size={22}
-                                                color={isSelected ? theme.colors.success : theme.colors.textLight}
+                                                color={isSelected ? theme.colors.primary : theme.colors.textLight}
                                             />
                                         </TouchableOpacity>
                                     );
@@ -481,8 +481,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#F9FAFB',
     },
     presetActive: {
-        backgroundColor: theme.colors.success,
-        borderColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
+        borderColor: theme.colors.primary,
     },
     presetText: {
         fontSize: theme.fontSizes.sm,
@@ -532,7 +532,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#FAFAFA',
     },
     gatewayOptionActive: {
-        borderColor: theme.colors.success,
+        borderColor: theme.colors.primary,
         backgroundColor: '#EDE5FF',
     },
     gatewayText: {
@@ -541,14 +541,14 @@ const styles = StyleSheet.create({
         color: theme.colors.textPrimary,
     },
     gatewayTextActive: {
-        color: theme.colors.success,
+        color: theme.colors.primary,
         fontWeight: theme.fontWeights.bold,
     },
     submitTouch: {
         borderRadius: theme.borderRadius.xl,
         overflow: 'hidden',
         elevation: 4,
-        shadowColor: theme.colors.success,
+        shadowColor: theme.colors.primary,
         shadowOffset: { width: 0, height: 3 },
         shadowOpacity: 0.22,
         shadowRadius: 8,
@@ -607,7 +607,7 @@ const styles = StyleSheet.create({
     modalDoneText: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.bold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     keyboardAvoidingView: {
         flex: 1,

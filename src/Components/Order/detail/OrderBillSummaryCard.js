@@ -260,7 +260,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                 <View style={[styles.totalContainer, (hasRefund || hasPaymentSummary) && styles.totalContainerWithFollowup]}>
                     <View style={styles.finalTotalRow}>
                         <View style={styles.totalLabelContainer}>
-                            <MaterialIcons name="account-balance-wallet" size={20} color={theme.colors.success} />
+                            <MaterialIcons name="account-balance-wallet" size={20} color={theme.colors.primary} />
                             <Text style={styles.totalsummaryLabel}>{getTranslation("grandtotal")}</Text>
                         </View>
                         <Text style={styles.detailTotal}>{fmt(displayedGrandTotal)}</Text>

@@ -78,7 +78,7 @@ const BottomTabNavigator = () => {
   const { getTranslation } = useTranslation();
 
   return (
-    <Tab.Navigator screenOptions={{ tabBarActiveTintColor: "green" }}>
+    <Tab.Navigator screenOptions={{ tabBarActiveTintColor: "#6200EA" }}>
       <Tab.Screen
         name={getTranslation('home')}
         component={HomeScreen}

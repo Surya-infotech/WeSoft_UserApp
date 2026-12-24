@@ -309,7 +309,7 @@ const GiftCardCheckoutSection = ({
                         <View style={styles.cardHeader}>
                             <View style={styles.headerLeft}>
                                 <View style={[styles.headerIconBox, styles.giftCardIconBox]}>
-                                    <MaterialIcons name="card-giftcard" size={19} color={theme.colors.success} />
+                                    <MaterialIcons name="card-giftcard" size={19} color={theme.colors.primary} />
                                 </View>
                                 <View style={styles.headerTextCol}>
                                     <Text style={styles.cardTitle}>{getTranslation('giftcards')}</Text>
@@ -357,7 +357,7 @@ const GiftCardCheckoutSection = ({
                                     <View style={styles.appliedTopRow}>
                                         <View style={styles.appliedCardInfo}>
                                             <View style={styles.appliedCodePill}>
-                                                <MaterialIcons name="confirmation-number" size={13} color={theme.colors.success} />
+                                                <MaterialIcons name="confirmation-number" size={13} color={theme.colors.primary} />
                                                 <Text style={styles.appliedCodeText} numberOfLines={1}>
                                                     {gc.maskedCode}
                                                 </Text>
@@ -459,7 +459,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     giftCardIconBox: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#EDE5FF',
     },
     headerTextCol: {
         flex: 1,
@@ -473,7 +473,7 @@ const styles = StyleSheet.create({
     giftCardAppliedSub: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.semibold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     savedChipList: {
         gap: 6,
@@ -483,11 +483,11 @@ const styles = StyleSheet.create({
         paddingHorizontal: 10,
         borderRadius: 999,
         borderWidth: 1,
-        borderColor: theme.colors.success,
+        borderColor: theme.colors.primary,
         backgroundColor: '#FFFFFF',
     },
     savedChipActive: {
-        backgroundColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
     },
     savedChipDisabled: {
         opacity: 0.55,
@@ -495,15 +495,15 @@ const styles = StyleSheet.create({
     savedChipText: {
         fontSize: 12,
         fontWeight: '700',
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     savedChipTextActive: {
         color: '#FFFFFF',
     },
     appliedRow: {
-        backgroundColor: '#ECFDF5',
+        backgroundColor: '#EDE5FF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#C8B6FF',
         padding: 12,
         borderRadius: theme.borderRadius.md,
         gap: 10,
@@ -525,7 +525,7 @@ const styles = StyleSheet.create({
         gap: 5,
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#C8B6FF',
         borderRadius: 7,
         paddingHorizontal: 8,
         paddingVertical: 3,
@@ -534,16 +534,16 @@ const styles = StyleSheet.create({
         fontFamily: 'monospace',
         fontWeight: '700',
         fontSize: 12.5,
-        color: '#065F46',
+        color: '#4B00B5',
     },
     appliedBalanceText: {
         fontSize: 12,
-        color: '#047857',
+        color: '#6200EA',
         fontWeight: '500',
     },
     appliedBalanceVal: {
         fontWeight: '700',
-        color: '#065F46',
+        color: '#4B00B5',
     },
     appliedInputRow: {
         flexDirection: 'row',
@@ -552,12 +552,12 @@ const styles = StyleSheet.create({
         gap: 12,
         paddingTop: 8,
         borderTopWidth: 1,
-        borderTopColor: '#D1FAE5',
+        borderTopColor: '#C8B6FF',
     },
     appliedInputLabel: {
         fontSize: 13,
         fontWeight: '600',
-        color: '#065F46',
+        color: '#4B00B5',
     },
     amountInputWrap: {
         flex: 1,
@@ -567,19 +567,19 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#C8B6FF',
         borderRadius: 10,
         paddingHorizontal: 10,
         gap: 6,
     },
     amountInputWrapFocused: {
-        borderColor: theme.colors.success,
+        borderColor: theme.colors.primary,
         borderWidth: 1.5,
     },
     currencyPrefix: {
         fontSize: 14,
         fontWeight: '700',
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     amountInput: {
         flex: 1,

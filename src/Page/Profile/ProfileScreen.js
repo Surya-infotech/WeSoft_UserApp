@@ -351,9 +351,9 @@ const Profile = () => {
                                         item.id === "1" && styles.signinIconContainer
                                     ]}>
                                         {item.isMaterial ? (
-                                            <MaterialIcons name={item.icon} size={22} color={item.id === "3" ? "#EF4444" : item.id === "1" ? "#10B981" : theme.colors.primary} />
+                                            <MaterialIcons name={item.icon} size={22} color={item.id === "3" ? "#EF4444" : item.id === "1" ? "#6200EA" : theme.colors.primary} />
                                         ) : (
-                                            <Icon name={item.icon} size={22} color={item.id === "3" ? "#EF4444" : item.id === "1" ? "#10B981" : theme.colors.primary} />
+                                            <Icon name={item.icon} size={22} color={item.id === "3" ? "#EF4444" : item.id === "1" ? "#6200EA" : theme.colors.primary} />
                                         )}
                                     </View>
                                     <Text style={[
@@ -505,7 +505,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#FEE2E2',
     },
     signinIconContainer: {
-        backgroundColor: '#D1FAE5',
+        backgroundColor: '#EDE5FF',
     },
     listText: {
         fontSize: 16,
@@ -517,7 +517,7 @@ const styles = StyleSheet.create({
         color: "#EF4444",
     },
     signinText: {
-        color: "#10B981",
+        color: "#6200EA",
     },
     progressCircleBase: {
         borderStyle: 'solid',

@@ -156,7 +156,7 @@ const CashbackWalletScreen = () => {
                         refreshing={refreshing}
                         onRefresh={() => loadAll(true)}
                         tintColor={theme.colors.primary}
-                        colors={[theme.colors.primary, theme.colors.success]}
+                        colors={[theme.colors.primary, theme.colors.primaryLight]}
                         progressBackgroundColor="#ffffff"
                     />
                 )}
@@ -183,7 +183,7 @@ const CashbackWalletScreen = () => {
                         {showSelectBusinessPrompt && renderPromptCard({
                             iconName: 'storefront',
                             iconColors: ['#EDE5FF', '#C8B6FF'],
-                            iconColor: theme.colors.success,
+                            iconColor: theme.colors.primary,
                             message: getTranslation('pleaseselectrestaurantfirst'),
                             buttonLabel: getTranslation('selectrestaurant'),
                             onPress: () => navigation.isFocused() && navigation.navigate('Select Restaurant'),
@@ -349,7 +349,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         overflow: 'hidden',
         elevation: 3,
-        shadowColor: theme.colors.success,
+        shadowColor: theme.colors.primary,
         shadowOffset: { width: 0, height: 3 },
         shadowOpacity: 0.2,
         shadowRadius: 6,

@@ -118,7 +118,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
                                 colors={['#EDE5FF', '#C8B6FF']}
                                 style={styles.sectionIconBox}
                             >
-                                <MaterialIcons name="qr-code-2" size={18} color={theme.colors.success} />
+                                <MaterialIcons name="qr-code-2" size={18} color={theme.colors.primary} />
                             </LinearGradient>
                             <Text style={styles.sectionTitle}>{displayCode}</Text>
                         </View>
@@ -153,7 +153,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
                                     colors={['#EDE5FF', '#C8B6FF']}
                                     style={styles.sectionIconBox}
                                 >
-                                    <MaterialIcons name="receipt-long" size={18} color={theme.colors.success} />
+                                    <MaterialIcons name="receipt-long" size={18} color={theme.colors.primary} />
                                 </LinearGradient>
                                 <Text style={styles.sectionTitle}>{getTranslation('giftcarddetails')}</Text>
                             </View>
@@ -168,7 +168,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
                         <View style={styles.amountTilesRow}>
                             <View style={styles.amountTile}>
                                 <View style={styles.amountTileTop}>
-                                    <MaterialIcons name="payments" size={15} color={theme.colors.success} />
+                                    <MaterialIcons name="payments" size={15} color={theme.colors.primary} />
                                     <Text style={styles.amountTileLabel} numberOfLines={2}>
                                         {getTranslation('gcinitialamount')}
                                     </Text>
@@ -178,7 +178,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
 
                             <View style={styles.amountTile}>
                                 <View style={styles.amountTileTop}>
-                                    <MaterialIcons name="redeem" size={15} color={theme.colors.success} />
+                                    <MaterialIcons name="redeem" size={15} color={theme.colors.primary} />
                                     <Text style={styles.amountTileLabel} numberOfLines={2}>
                                         {getTranslation('gcredeemedamount')}
                                     </Text>
@@ -193,7 +193,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
                                     {idx > 0 ? <View style={styles.detailDivider} /> : null}
                                     <View style={styles.detailRow}>
                                         <View style={styles.detailIconBox}>
-                                            <MaterialIcons name={row.icon} size={17} color={theme.colors.success} />
+                                            <MaterialIcons name={row.icon} size={17} color={theme.colors.primary} />
                                         </View>
                                         <Text style={styles.metaLabel}>{row.label}</Text>
                                         <Text style={styles.metaVal} numberOfLines={2}>
@@ -228,7 +228,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: 20,
         elevation: 4,
-        shadowColor: theme.colors.success,
+        shadowColor: theme.colors.primary,
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.25,
         shadowRadius: 8,

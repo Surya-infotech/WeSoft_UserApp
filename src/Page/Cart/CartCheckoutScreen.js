@@ -1268,7 +1268,7 @@ const CartCheckoutScreen = () => {
                     activeOpacity={0.85}
                 >
                     <LinearGradient
-                        colors={!operatingHoursEval.canOrder ? ['#9CA3AF', '#6B7280'] : [theme.colors.success, theme.colors.accentDark]}
+                        colors={!operatingHoursEval.canOrder ? ['#9CA3AF', '#6B7280'] : [theme.colors.primary, theme.colors.primaryDark]}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 0 }}
                         style={styles.confirmGradient}

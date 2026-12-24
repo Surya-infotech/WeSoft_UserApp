@@ -427,7 +427,7 @@ const styles = StyleSheet.create({
     productPrice: {
         fontSize: theme.fontSizes.lg,
         fontWeight: theme.fontWeights.extrabold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     itemDealTag: {
         backgroundColor: "#FEF3C7",
@@ -596,7 +596,7 @@ const styles = StyleSheet.create({
     },
     addonPrice: {
         fontSize: theme.fontSizes.sm + 1,
-        color: theme.colors.success,
+        color: theme.colors.primary,
         fontWeight: theme.fontWeights.semibold,
     },
     specialInstructionsContainer: {
@@ -814,11 +814,11 @@ const styles = StyleSheet.create({
         marginHorizontal: theme.spacing.base,
         marginBottom: theme.spacing.base,
         borderRadius: theme.borderRadius.lg,
-        backgroundColor: theme.colors.success + "10",
+        backgroundColor: theme.colors.primary + "10",
         paddingHorizontal: theme.spacing.sm + 1,
         paddingVertical: theme.spacing.sm + 1,
         borderWidth: 2,
-        borderColor: theme.colors.success + "40",
+        borderColor: theme.colors.primary + "40",
     },
     finalTotalRow: {
         flexDirection: "row",
@@ -839,7 +839,7 @@ const styles = StyleSheet.create({
     },
     detailTotal: {
         fontSize: theme.fontSizes.xl,
-        color: theme.colors.success,
+        color: theme.colors.primary,
         fontWeight: theme.fontWeights.extrabold,
         letterSpacing: 0,
     },
@@ -1139,7 +1139,7 @@ const styles = StyleSheet.create({
         color: "#fff",
     },
     inlineAddMoreButton: {
-        backgroundColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
         width: 32,
         height: 32,
         borderRadius: theme.borderRadius.md,
@@ -1240,7 +1240,7 @@ const styles = StyleSheet.create({
         marginTop: 20,
     },
     downloadInvoiceButton: {
-        backgroundColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
         paddingVertical: theme.spacing.md,
         paddingHorizontal: theme.spacing.lg,
         borderRadius: theme.borderRadius.lg,

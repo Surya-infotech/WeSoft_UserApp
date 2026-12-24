@@ -318,7 +318,7 @@ const BusinessRewardDetailsScreen = () => {
                             refreshing={refreshing}
                             onRefresh={() => loadDetails(true)}
                             tintColor={theme.colors.primary}
-                            colors={[theme.colors.primary, theme.colors.success]}
+                            colors={[theme.colors.primary, theme.colors.primaryLight]}
                             progressBackgroundColor="#ffffff"
                         />
                     }
@@ -993,8 +993,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#F8FAFC',
     },
     tabPillActive: {
-        backgroundColor: theme.colors.success,
-        borderColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
+        borderColor: theme.colors.primary,
     },
     tabPillText: {
         fontSize: 13,
@@ -1158,8 +1158,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#ffffff',
     },
     filterPillActive: {
-        backgroundColor: theme.colors.success,
-        borderColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
+        borderColor: theme.colors.primary,
     },
     filterText: {
         fontSize: 12.5,

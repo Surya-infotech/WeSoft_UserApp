@@ -253,7 +253,7 @@ const styles = StyleSheet.create({
         fontFamily: theme.fontFamily.default,
     },
     submitButton: {
-        backgroundColor: theme.colors.success,
+        backgroundColor: theme.colors.primary,
         paddingVertical: theme.spacing.md,
         paddingHorizontal: theme.spacing.xl,
         borderRadius: theme.borderRadius.lg,

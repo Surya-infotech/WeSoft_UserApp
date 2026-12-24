@@ -288,7 +288,7 @@ const OrderList = () => {
                     end={{ x: 1, y: 1 }}
                     style={styles.totalSection}
                 >
-                    <MaterialIcons name="account-balance-wallet" size={20} color={theme.colors.success} />
+                    <MaterialIcons name="account-balance-wallet" size={20} color={theme.colors.primary} />
                     <Text style={styles.totalAmount}>
                         {formatPrice(item.totalprice, item.currencysymbol, item.currencyposition, item.thousandseparator, item.decimalseparator, item.decimal)}
                     </Text>
@@ -317,7 +317,7 @@ const OrderList = () => {
                             colors={[theme.colors.gradientStart + '20', theme.colors.gradientEnd + '15']}
                             style={styles.emptyIconGradient}
                         >
-                            <MaterialIcons name="receipt-long" size={60} color={theme.colors.success} style={styles.emptyStateIcon} />
+                            <MaterialIcons name="receipt-long" size={60} color={theme.colors.primary} style={styles.emptyStateIcon} />
                         </LinearGradient>
                     </View>
                     <Text style={styles.emptyTitle}>{getTranslation("noorderfound")}</Text>
@@ -380,7 +380,7 @@ const OrderList = () => {
                         refreshing={refreshing}
                         onRefresh={onRefresh}
                         tintColor={theme.colors.primary}
-                        colors={[theme.colors.primary, theme.colors.success]}
+                        colors={[theme.colors.primary, theme.colors.primaryLight]}
                         progressBackgroundColor="#ffffff"
                     />
                 }
@@ -541,14 +541,14 @@ const styles = StyleSheet.create({
         padding: theme.spacing.md,
         borderRadius: theme.borderRadius.lg,
         borderWidth: 1,
-        borderColor: theme.colors.success + '30',
+        borderColor: theme.colors.primary + '30',
         gap: theme.spacing.sm,
     },
     totalAmount: {
         flex: 1,
         fontSize: theme.fontSizes.lg,
         fontWeight: theme.fontWeights.extrabold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
         letterSpacing: -0.5,
         textAlign: 'right',
     },

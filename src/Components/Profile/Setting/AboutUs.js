@@ -102,7 +102,7 @@ const AboutUsScreen = () => {
                         refreshing={refreshing}
                         onRefresh={() => loadGeneralSettings(true)}
                         tintColor={theme.colors.primary}
-                        colors={[theme.colors.primary, theme.colors.success]}
+                        colors={[theme.colors.primary, theme.colors.primaryLight]}
                         progressBackgroundColor="#ffffff"
                     />
                 }

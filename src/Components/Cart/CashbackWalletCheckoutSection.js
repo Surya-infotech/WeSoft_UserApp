@@ -175,7 +175,7 @@ const CashbackWalletCheckoutSection = ({
                         <View style={styles.cardHeader}>
                             <View style={styles.headerLeft}>
                                 <View style={[styles.headerIconBox, styles.walletIconBox]}>
-                                    <MaterialIcons name="account-balance-wallet" size={19} color={theme.colors.success} />
+                                    <MaterialIcons name="account-balance-wallet" size={19} color={theme.colors.primary} />
                                 </View>
                                 <View style={styles.headerTextCol}>
                                     <Text style={styles.cardTitle}>{getTranslation('cbusewalletbalance')}</Text>
@@ -188,7 +188,7 @@ const CashbackWalletCheckoutSection = ({
                             <Switch
                                 value={isChecked}
                                 trackColor={{ false: '#CBD5E1', true: '#C8B6FF' }}
-                                thumbColor={isChecked ? theme.colors.success : '#F8FAFC'}
+                                thumbColor={isChecked ? theme.colors.primary : '#F8FAFC'}
                                 onValueChange={(val) =>
                                     onUpdateWallet?.(val ? roundMoney(Math.min(availableWallet, afterGc)) : 0)
                                 }
@@ -249,7 +249,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     walletIconBox: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#EDE5FF',
     },
     headerTextCol: {
         flex: 1,
@@ -266,15 +266,15 @@ const styles = StyleSheet.create({
     },
     walletBalanceStrong: {
         fontWeight: theme.fontWeights.extrabold,
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     walletBreakdownRow: {
         flexDirection: 'row',
         justifyContent: 'space-between',
         alignItems: 'center',
-        backgroundColor: '#ECFDF5',
+        backgroundColor: '#EDE5FF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#C8B6FF',
         borderRadius: 8,
         paddingHorizontal: 10,
         paddingVertical: 7,
@@ -282,12 +282,12 @@ const styles = StyleSheet.create({
     walletBreakdownLabel: {
         fontSize: 12.5,
         fontWeight: '600',
-        color: '#065F46',
+        color: '#4B00B5',
     },
     walletBreakdownValue: {
         fontSize: 12.5,
         fontWeight: '800',
-        color: theme.colors.success,
+        color: theme.colors.primary,
     },
     wrapWebsite: {
         marginBottom: 0,

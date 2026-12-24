@@ -279,7 +279,7 @@ const BranchDetails = () => {
                         refreshing={refreshing}
                         onRefresh={onRefresh}
                         tintColor={theme.colors.primary}
-                        colors={[theme.colors.primary, theme.colors.success]}
+                        colors={[theme.colors.primary, theme.colors.primaryLight]}
                         progressBackgroundColor="#ffffff"
                     />
                 }
@@ -480,10 +480,10 @@ const BranchDetails = () => {
                                     <View style={styles.sectionCardInner}>
                                         <View style={styles.sectionHeaderRow}>
                                             <LinearGradient
-                                                colors={['#E8F5E9', '#C8E6C9']}
+                                                colors={['#EDE5FF', '#C8B6FF']}
                                                 style={styles.sectionHeaderIconBox}
                                             >
-                                                <MaterialIcons name="confirmation-number" size={19} color={theme.colors.success} />
+                                                <MaterialIcons name="confirmation-number" size={19} color={theme.colors.primary} />
                                             </LinearGradient>
                                             <Text style={styles.sectionCardTitle}>{getTranslation('promocoupons')}</Text>
                                         </View>

@@ -461,7 +461,7 @@ const CartPreviewScreen = () => {
               <View style={styles.giftCardHeader}>
                 <View style={styles.giftCardHeaderLeft}>
                   <View style={styles.giftCardIconBox}>
-                    <MaterialIcons name="card-giftcard" size={19} color={theme.colors.success} />
+                    <MaterialIcons name="card-giftcard" size={19} color={theme.colors.primary} />
                   </View>
                   <Text style={styles.giftCardTitle}>{getTranslation('giftcards')}</Text>
                 </View>
@@ -474,7 +474,7 @@ const CartPreviewScreen = () => {
                   <View key={gc.giftCardId || gcIdx} style={styles.giftCardDetailBox}>
                     <View style={styles.giftCardDetailTop}>
                       <View style={styles.giftCardCodePill}>
-                        <MaterialIcons name="confirmation-number" size={13} color={theme.colors.success} />
+                        <MaterialIcons name="confirmation-number" size={13} color={theme.colors.primary} />
                         <Text style={styles.giftCardCodeText} numberOfLines={1}>
                           {gc.maskedCode || gc.code || '-'}
                         </Text>
@@ -926,7 +926,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: '#E8F5E9',
+    backgroundColor: '#EDE5FF',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -936,9 +936,9 @@ const styles = StyleSheet.create({
     color: theme.colors.textDark,
   },
   giftCardDetailBox: {
-    backgroundColor: '#ECFDF5',
+    backgroundColor: '#F5F6FA',
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: '#C8B6FF',
     borderRadius: theme.borderRadius.md,
     padding: 12,
     gap: 6,
@@ -956,7 +956,7 @@ const styles = StyleSheet.create({
     gap: 5,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: '#C8B6FF',
     borderRadius: 7,
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -965,12 +965,12 @@ const styles = StyleSheet.create({
     fontFamily: 'monospace',
     fontSize: 12.5,
     fontWeight: '700',
-    color: '#065F46',
+    color: '#4B00B5',
   },
   giftCardPaidText: {
     fontSize: theme.fontSizes.base,
     fontWeight: theme.fontWeights.bold,
-    color: theme.colors.success,
+    color: theme.colors.primary,
   },
   giftCardMetaRow: {
     flexDirection: 'row',
@@ -980,12 +980,12 @@ const styles = StyleSheet.create({
   },
   giftCardMetaLabel: {
     fontSize: 12.5,
-    color: '#047857',
+    color: '#6200EA',
     fontWeight: '500',
   },
   giftCardMetaValue: {
     fontSize: 12.5,
-    color: '#065F46',
+    color: '#4B00B5',
     fontWeight: '700',
   },
   unlimitedBadgeIcon: {

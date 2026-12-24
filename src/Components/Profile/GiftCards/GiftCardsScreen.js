@@ -104,7 +104,7 @@ const GiftCardsScreen = () => {
                         refreshing={refreshing}
                         onRefresh={() => loadAll(true)}
                         tintColor={theme.colors.primary}
-                        colors={[theme.colors.primary, theme.colors.success]}
+                        colors={[theme.colors.primary, theme.colors.primaryLight]}
                         progressBackgroundColor="#ffffff"
                     />
                 )}
@@ -157,7 +157,7 @@ const GiftCardsScreen = () => {
                                             colors={['#EDE5FF', '#C8B6FF']}
                                             style={styles.sectionIconBox}
                                         >
-                                            <MaterialIcons name="storefront" size={18} color={theme.colors.success} />
+                                            <MaterialIcons name="storefront" size={18} color={theme.colors.primary} />
                                         </LinearGradient>
                                         <Text style={styles.selectBizText}>
                                             {getTranslation('pleaseselectrestaurantfirst')}
@@ -206,7 +206,7 @@ const GiftCardsScreen = () => {
                                 colors={['#EDE5FF', '#C8B6FF']}
                                 style={styles.sectionIconBox}
                             >
-                                <MaterialIcons name="card-giftcard" size={18} color={theme.colors.success} />
+                                <MaterialIcons name="card-giftcard" size={18} color={theme.colors.primary} />
                             </LinearGradient>
                             <Text style={styles.sectionTitle}>{getTranslation('gcissuedcards')}</Text>
                         </View>
@@ -214,7 +214,7 @@ const GiftCardsScreen = () => {
                         {giftCards.length === 0 ? (
                             <View style={styles.emptyCardsBox}>
                                 <LinearGradient colors={['#EDE5FF', '#C8B6FF']} style={styles.emptyCardsIconCircle}>
-                                    <MaterialIcons name="card-giftcard" size={30} color={theme.colors.success} />
+                                    <MaterialIcons name="card-giftcard" size={30} color={theme.colors.primary} />
                                 </LinearGradient>
                                 <Text style={styles.emptyCardsTitle}>{getTranslation('gcnogiftcardsfound')}</Text>
                                 <Text style={styles.emptyDescText}>{getTranslation('gcnogiftcardsdesc')}</Text>
@@ -255,7 +255,7 @@ const GiftCardsScreen = () => {
                                                         colors={['#EDE5FF', '#C8B6FF']}
                                                         style={styles.issuedCardIconBox}
                                                     >
-                                                        <MaterialIcons name="card-giftcard" size={18} color={theme.colors.success} />
+                                                        <MaterialIcons name="card-giftcard" size={18} color={theme.colors.primary} />
                                                     </LinearGradient>
                                                     <View style={styles.issuedCardCodeWrap}>
                                                         <Text style={styles.cardCode} numberOfLines={1}>
@@ -277,7 +277,7 @@ const GiftCardsScreen = () => {
                                                         </Text>
                                                     </View>
                                                     <View style={styles.qrIconPill}>
-                                                        <MaterialIcons name="qr-code-2" size={18} color={theme.colors.success} />
+                                                        <MaterialIcons name="qr-code-2" size={18} color={theme.colors.primary} />
                                                     </View>
                                                 </View>
                                             </View>
@@ -405,7 +405,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         overflow: 'hidden',
         elevation: 3,
-        shadowColor: theme.colors.success,
+        shadowColor: theme.colors.primary,
         shadowOffset: { width: 0, height: 3 },
         shadowOpacity: 0.2,
         shadowRadius: 6,
@@ -571,7 +571,7 @@ const styles = StyleSheet.create({
     },
     balanceBoxValue: {
         fontSize: theme.fontSizes.md,
-        color: theme.colors.success,
+        color: theme.colors.primary,
         fontWeight: theme.fontWeights.bold,
     },
     cardMetaRows: {
