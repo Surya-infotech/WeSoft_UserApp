@@ -2,6 +2,7 @@
   "expo": {
     "name": "WeSoft 360",
     "slug": "wesoft-360",
+    "owner": "vve-az-llc",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/Main_Logo.png",
@@ -54,12 +55,16 @@
       ],
       "package": "com.wesoft.app360",
       "googleServicesFile": "./google-services.json",
-      "label": "WeSoft 360"
+      "label": "WeSoft 360",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "extra": {
       "BACKEND_URL": "http://192.168.31.86:8081",
       "eas": {
-        "projectId": "70a555fd-1cc0-4341-8421-368de9dfec28"
+        "projectId": "4f3a71a2-d90c-4dea-87d8-a77cccf8f374"
       }
     },
     "permissions": [
