@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "166494710636",
-    "project_id": "savoryops-notification",
-    "storage_bucket": "savoryops-notification.firebasestorage.app"
+    "project_number": "426393458509",
+    "project_id": "wesoft-57969",
+    "storage_bucket": "wesoft-57969.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:166494710636:android:6977623fa2d80b8cf1e149",
+        "mobilesdk_app_id": "1:426393458509:android:577ece78d0f25fed964904",
         "android_client_info": {
-          "package_name": "com.savoryops"
+          "package_name": "com.wesoft.app360"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAb9pJKsEJcIh9rLWjt6Rkox5aM20ZbK0w"
+          "current_key": "AIzaSyC2O1tLGIXMbdsB9L2l-4tUf8akLO-SChc"
         }
       ],
       "services": {
