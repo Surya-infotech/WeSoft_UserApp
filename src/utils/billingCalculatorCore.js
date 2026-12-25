@@ -1,9 +1,9 @@
 /**
  * Shared Cart Billing & Tax Breakdown Core Engine for WeSoft
  * Single canonical source of truth across:
- *   - SavoryOps_UserWebsite
- *   - SavoryOps_UserApp
- *   - SavoryOpsEmployeeApp
+ *   - WeSoft_UserWebsite
+ *   - WeSoft_UserApp
+ *   - WeSoftEmployeeApp
  *
  * Handles:
  * - Subtotal calculation (item price + weighted scale items + selected addons)
