@@ -29,7 +29,7 @@ const PrivacyPolicyScreen = () => {
     }, [navigation, getTranslation]);
 
     const handleEmailPress = () => {
-        Linking.openURL('mailto:info@savoryops.com').catch((err) =>
+        Linking.openURL('mailto:info@wesoft.az').catch((err) =>
             console.log('Error opening mail:', err)
         );
     };
@@ -611,7 +611,7 @@ const PrivacyPolicyScreen = () => {
                         </View>
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Technical Support & Privacy Inquiries</Text>
-                            <Text style={styles.contactValue}>info@savoryops.com</Text>
+                            <Text style={styles.contactValue}>info@wesoft.az</Text>
                             <Text style={styles.contactNote}>Account assistance and privacy queries</Text>
                         </View>
                         <MaterialIcons name="open-in-new" size={18} color="#94A3B8" />
