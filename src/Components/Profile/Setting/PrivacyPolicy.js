@@ -96,7 +96,7 @@ const PrivacyPolicyScreen = () => {
 
                     <Text style={styles.paragraph}>
                         This Privacy Policy governs the collection, processing, storage, and protection of data within the{' '}
-                        <Text style={styles.boldText}>WeSoft 360</Text> mobile application (&ldquo;WeSoft 360&rdquo;) operated by WeSoft Technologies (&ldquo;WeSoft&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
+                        <Text style={styles.boldText}>WeSoft 360</Text> mobile application (&ldquo;WeSoft 360&rdquo;) operated by VVE AZ LLC (&ldquo;WeSoft&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
                         <Text style={styles.linkText} onPress={handleWebsitePress}>https://savoryops.com</Text>.
                     </Text>
 
@@ -623,8 +623,8 @@ const PrivacyPolicyScreen = () => {
                         </View>
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Headquarters</Text>
-                            <Text style={styles.contactValue}>WeSoft Technologies</Text>
-                            <Text style={styles.contactNote}>Surat, Gujarat, India</Text>
+                            <Text style={styles.contactValue}>VVE AZ LLC</Text>
+                            <Text style={styles.contactNote}>AZ1073, Azerbaijan, Baku, H.Aliyev ave.152 • +994702253555</Text>
                         </View>
                     </View>
                 </View>
