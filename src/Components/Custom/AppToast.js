@@ -13,7 +13,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import MaterialIcons from 'react-native-vector-icons/MaterialIcons';
 import { useTranslation } from '../../context/translation';
 
-export const SHOW_TOAST_EVENT = 'SAVORYOPS_SHOW_TOAST';
+export const SHOW_TOAST_EVENT = 'WESOFT_SHOW_TOAST';
 
 const TOAST_THEMES = {
     success: {
