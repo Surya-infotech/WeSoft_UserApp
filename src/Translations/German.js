@@ -391,7 +391,7 @@ export default {
   daysago: "vor ${count} T.",
   deleteallnotificationsconfirm: "Möchten Sie wirklich alle Benachrichtigungen löschen?",
   warning: "Warnung",
-  savoryopsupdate: "WeSoft-Aktualisierung",
+  wesoftupdate: "WeSoft-Aktualisierung",
   notavailable: "N/V",
   am: "AM",
   pm: "PM",

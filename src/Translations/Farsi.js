@@ -391,7 +391,7 @@ export default {
   daysago: "${count} روز پیش",
   deleteallnotificationsconfirm: "آیا مطمئن هستید که می‌خواهید همه اعلان‌ها را حذف کنید؟",
   warning: "هشدار",
-  savoryopsupdate: "به‌روزرسانی WeSoft",
+  wesoftupdate: "به‌روزرسانی WeSoft",
   notavailable: "ناموجود",
   am: "ق.ظ",
   pm: "ب.ظ",

@@ -391,7 +391,7 @@ export default {
   daysago: "منذ ${count} ي",
   deleteallnotificationsconfirm: "هل أنت متأكد من رغبتك في حذف جميع الإشعارات؟",
   warning: "تحذير",
-  savoryopsupdate: "تحديث WeSoft",
+  wesoftupdate: "تحديث WeSoft",
   notavailable: "غير متوفر",
   am: "ص",
   pm: "م",

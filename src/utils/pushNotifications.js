@@ -350,7 +350,7 @@ async function handleIncomingNotification(notification) {
   const content = notification?.request?.content || {};
   const data = content?.data || {};
   const rawTitle = content?.title || data?.title || "";
-  const titleKey = rawTitle ? null : "savoryopsupdate";
+  const titleKey = rawTitle ? null : "wesoftupdate";
   const message = content?.body || data?.body || "";
   const { targetScreen, targetParams } = buildTargetNavigation(data);
 

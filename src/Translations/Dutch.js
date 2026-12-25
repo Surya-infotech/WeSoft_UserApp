@@ -391,7 +391,7 @@ export default {
   daysago: "${count}d geleden",
   deleteallnotificationsconfirm: "Weet je zeker dat je alle meldingen wilt verwijderen?",
   warning: "Waarschuwing",
-  savoryopsupdate: "WeSoft-update",
+  wesoftupdate: "WeSoft-update",
   notavailable: "N.v.t.",
   am: "AM",
   pm: "PM",
