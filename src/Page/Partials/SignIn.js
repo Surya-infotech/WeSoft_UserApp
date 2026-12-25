@@ -149,7 +149,7 @@ const SignIn = () => {
             const appVersion = Constants?.expoConfig?.version;
 
             const deviceName = brand || modelName || rawDeviceName || `${brand} Device`;
-            const browserdetails = `WeSoft User App v${appVersion}`.trim();
+            const browserdetails = `WeSoft 360 v${appVersion}`.trim();
 
             return {
                 device: deviceName,
@@ -159,7 +159,7 @@ const SignIn = () => {
             const os = Platform.OS === 'ios' ? 'iOS' : 'Android';
             return {
                 device: `${os} Device`,
-                browserdetails: 'WeSoft User App v1.0.0',
+                browserdetails: 'WeSoft 360 v1.0.0',
             };
         }
     };

@@ -115,7 +115,7 @@ const AboutUsScreen = () => {
                             resizeMode="contain"
                         />
                     </View>
-                    <Text style={styles.appName}>{appDisplayName || 'WeSoft'}</Text>
+                    <Text style={styles.appName}>{appDisplayName || 'WeSoft 360'}</Text>
                     <Text style={styles.appTagline}>{getTranslation('yourrestaurantmanagementsolution')}</Text>
                 </View>
 

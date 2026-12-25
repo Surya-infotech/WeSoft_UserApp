@@ -52,7 +52,7 @@ const PrivacyPolicyScreen = () => {
                     <View style={styles.headerBadge}>
                         <MaterialIcons name="verified-user" size={15} color="#4B00B5" />
                         <Text style={styles.headerBadgeText}>
-                            User App Data Protection & Privacy Compliance
+                            WeSoft 360 Data Protection & Privacy Compliance
                         </Text>
                     </View>
 
@@ -72,7 +72,7 @@ const PrivacyPolicyScreen = () => {
                         </View>
                         <View style={styles.metaPill}>
                             <Text style={styles.metaLabel}>Version: </Text>
-                            <Text style={styles.metaValue}>2.4.0 (User App)</Text>
+                            <Text style={styles.metaValue}>1.0.0 (WeSoft 360)</Text>
                         </View>
                         <View style={styles.metaPill}>
                             <Text style={styles.metaLabel}>Compliance: </Text>
@@ -96,12 +96,12 @@ const PrivacyPolicyScreen = () => {
 
                     <Text style={styles.paragraph}>
                         This Privacy Policy governs the collection, processing, storage, and protection of data within the{' '}
-                        <Text style={styles.boldText}>WeSoft: Dine & Food Order</Text> mobile application (&ldquo;UserApp&rdquo;) operated by WeSoft Technologies (&ldquo;WeSoft&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
+                        <Text style={styles.boldText}>WeSoft 360</Text> mobile application (&ldquo;WeSoft 360&rdquo;) operated by WeSoft Technologies (&ldquo;WeSoft&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
                         <Text style={styles.linkText} onPress={handleWebsitePress}>https://savoryops.com</Text>.
                     </Text>
 
                     <Text style={styles.paragraph}>
-                        Our UserApp enables diners and restaurant customers to discover restaurant branches, browse menus, customize dishes, scan table QR codes for self-ordering, manage delivery addresses, track live order statuses, and receive digital receipts.
+                        WeSoft 360 enables diners and restaurant customers to discover restaurant branches, browse menus, customize dishes, scan table QR codes for self-ordering, manage delivery addresses, track live order statuses, and receive digital receipts.
                     </Text>
 
                     <View style={styles.gridContainer}>
@@ -479,7 +479,7 @@ const PrivacyPolicyScreen = () => {
                     <View style={styles.subsectionCard}>
                         <Text style={styles.subsectionTitle}>End-to-End Encryption</Text>
                         <Text style={styles.subText}>
-                            All data transmitted between the UserApp and our cloud servers is encrypted using modern TLS 1.3 standards. All stored databases and asset volumes are encrypted at rest with AES-256.
+                            All data transmitted between WeSoft 360 and our cloud servers is encrypted using modern TLS 1.3 standards. All stored databases and asset volumes are encrypted at rest with AES-256.
                         </Text>
                     </View>
 

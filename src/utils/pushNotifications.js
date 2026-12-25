@@ -177,7 +177,7 @@ const persistCustomerPushToken = async (
     },
     body: JSON.stringify({
       fcmToken: cleanPushToken,
-      device: `${Platform.OS === "ios" ? "iOS" : "Android"} App`,
+      device: `${Platform.OS === "ios" ? "iOS" : "Android"} WeSoft 360`,
     }),
   });
 
