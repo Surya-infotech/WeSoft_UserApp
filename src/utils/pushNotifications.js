@@ -16,7 +16,7 @@ let registerGeneration = 0;
 let loggingOutInProgress = false;
 let didWarnExpoGoPush = false;
 
-export const CUSTOMER_PUSH_TOKEN_KEY = "SAVORYOPS_CUSTOMER_PUSH_TOKEN";
+export const CUSTOMER_PUSH_TOKEN_KEY = "WESOFT_CUSTOMER_PUSH_TOKEN";
 
 const isAndroidExpoGo = () =>
   Platform.OS === "android" && typeof isRunningInExpoGo === "function" && isRunningInExpoGo();

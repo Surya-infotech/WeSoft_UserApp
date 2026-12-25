@@ -3,7 +3,7 @@ import Constants from 'expo-constants';
 import './eventEmitter';
 import { getCustomerToken } from './secureTokenStorage';
 
-const LEGACY_NOTIFICATION_STORAGE_KEY = 'savoryops_customer_notifications';
+const LEGACY_NOTIFICATION_STORAGE_KEY = 'wesoft_customer_notifications';
 const MAX_LOCAL_NOTIFICATIONS = 50;
 const MAX_PENDING_PUSH = 20;
 const PENDING_PUSH_TTL_MS = 120000;
