@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { CommonActions } from '@react-navigation/native';
 import Constants from 'expo-constants';
 import { showToast } from '../Components/Custom/Toast';
-import { translateByLocale } from '../context/translation';
+import { LANGUAGE_CODE_STORAGE_KEY, translateByLocale } from '../context/translation';
 import './eventEmitter';
 import { clearInMemoryNotifications } from './notificationService';
 import {
@@ -149,7 +149,7 @@ export const performCustomerLogout = async ({
     activeLogoutPromise = (async () => {
         let locale = 'en';
         try {
-            const storedLocale = await AsyncStorage.getItem('savoryopsuserlanguagecode');
+            const storedLocale = await AsyncStorage.getItem(LANGUAGE_CODE_STORAGE_KEY);
             if (storedLocale) locale = storedLocale;
         } catch {
             // ignore locale lookup error

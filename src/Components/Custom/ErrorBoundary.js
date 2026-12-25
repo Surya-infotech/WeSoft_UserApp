@@ -1,7 +1,7 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import React from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
-import { translateByLocale } from "../../context/translation";
+import { LANGUAGE_CODE_STORAGE_KEY, translateByLocale } from "../../context/translation";
 
 class ErrorBoundary extends React.Component {
   constructor(props) {
@@ -26,7 +26,7 @@ class ErrorBoundary extends React.Component {
 
   syncLocale = async () => {
     try {
-      const stored = await AsyncStorage.getItem("savoryopsuserlanguagecode");
+      const stored = await AsyncStorage.getItem(LANGUAGE_CODE_STORAGE_KEY);
       if (stored && stored !== this.state.locale) {
         this.setState({ locale: stored });
       }

@@ -4,7 +4,11 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useState } from "reac
 import { FlatList, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import MaterialIcons from 'react-native-vector-icons/MaterialIcons';
-import { useTranslation } from '../../../context/translation';
+import {
+    LANGUAGE_CODE_STORAGE_KEY,
+    LANGUAGE_NAME_STORAGE_KEY,
+    useTranslation,
+} from '../../../context/translation';
 import theme from '../../../styles/theme';
 import { showToast } from '../../Custom/Toast';
 import { LANGUAGES } from '../../../constants/languages';
@@ -34,7 +38,7 @@ const LanguageSettingsScreen = () => {
 
     const loadSelectedLanguage = useCallback(async () => {
         try {
-            const storedLanguageCode = await AsyncStorage.getItem('savoryopsuserlanguagecode');
+            const storedLanguageCode = await AsyncStorage.getItem(LANGUAGE_CODE_STORAGE_KEY);
             if (storedLanguageCode) {
                 setSelectedLanguageCode(storedLanguageCode);
             } else {
@@ -54,7 +58,7 @@ const LanguageSettingsScreen = () => {
         setSelectedLanguageCode(language.code);
         try {
             await setAppLocale(language.code);
-            await AsyncStorage.setItem('savoryopsuserlangugage', language.name);
+            await AsyncStorage.setItem(LANGUAGE_NAME_STORAGE_KEY, language.name);
             showToast('success', getTranslation('success'), getTranslation('languageschangedsuccessfully'));
             navigation.goBack();
         } catch (error) {
