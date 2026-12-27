@@ -31,18 +31,6 @@ import { getCustomerPushToken, markCustomerPushTokenRegistered, registerCustomer
 import { setCustomerToken } from '../../utils/secureTokenStorage';
 
 const OTP_LENGTH = 6;
-const IS_DEMO_ENABLED = true;
-const DEFAULT_DEMO_OTP = IS_DEMO_ENABLED ? '123456' : '';
-
-const DEMO_USER = {
-    name: 'Liam Smith',
-    phone: '+1 212 555 0101',
-    rawPhone: '+12125550101',
-    nationalNumber: '2125550101',
-    countryCode: 'US',
-    callingCode: '1',
-    flag: '🇺🇸',
-};
 
 const maskPhoneForDisplay = (raw) => {
     if (!raw || typeof raw !== 'string') return '';
@@ -63,14 +51,10 @@ const SignIn = () => {
     const [mobileNumber, setMobileNumber] = useState('');
     const [mobileNumberError, setMobileNumberError] = useState('');
     const [countryCode, setCountryCode] = useState('IN');
-    const [nationalNumber, setNationalNumber] = useState('');
-    const [phoneInputKey, setPhoneInputKey] = useState(0);
-    const [isDemoFilled, setIsDemoFilled] = useState(false);
     const [isOtpSent, setIsOtpSent] = useState(false);
     const [otp, setOtp] = useState('');
     const [otpError, setOtpError] = useState('');
     const [loading, setLoading] = useState(false);
-    const [demoLoading, setDemoLoading] = useState(false);
     const [resending, setResending] = useState(false);
     const [resendTimer, setResendTimer] = useState(0);
     const [currentFlag, setCurrentFlag] = useState('🇺🇸');
@@ -372,110 +356,10 @@ const SignIn = () => {
         setOtpError('');
     };
 
-    const handleDemoLogin = async () => {
-        if (!IS_DEMO_ENABLED || !DEFAULT_DEMO_OTP || loading || demoLoading) return;
-        if (isOtpSent) {
-            setIsOtpSent(false);
-            setOtp('');
-            setOtpError('');
-        }
-        setMobileNumberError('');
-        setCountryCode(DEMO_USER.countryCode);
-        setNationalNumber(DEMO_USER.nationalNumber);
-        setMobileNumber(DEMO_USER.rawPhone);
-        setPhoneInputKey((prev) => prev + 1);
-        setIsDemoFilled(true);
-        setDemoLoading(true);
-
-        try {
-            const deviceInfo = getDeviceDetails();
-            const ipaddress = await getPublicIpAddress();
-            const fcmToken = await Promise.race([
-                getCustomerPushToken({ requestPermission: false }),
-                new Promise((resolve) => setTimeout(() => resolve(null), 1000)),
-            ]);
-
-            const verifyPayload = {
-                phone: DEMO_USER.rawPhone,
-                otp: DEFAULT_DEMO_OTP,
-                device: deviceInfo.device,
-                browserdetails: deviceInfo.browserdetails,
-                ...(fcmToken ? { fcmToken } : {}),
-                ipaddress: ipaddress,
-            };
-
-            let response = await fetch(`${BACKEND_URL}/Customer/General/VerifySignInPhoneOtp`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json', 'x-user': 'customer' },
-                body: JSON.stringify(verifyPayload),
-            });
-
-            let data = null;
-            try {
-                data = await response.json();
-            } catch {
-                data = null;
-            }
-
-            if (
-                !response.ok &&
-                (response.status === 404 ||
-                    data?.message === 'OTP not found or expired. Please request a new OTP.')
-            ) {
-                const sendResponse = await fetch(`${BACKEND_URL}/Customer/General/SigninPhoneSendOtp`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'x-user': 'customer' },
-                    body: JSON.stringify({
-                        phone: DEMO_USER.rawPhone,
-                        device: deviceInfo.device,
-                        ipaddress: ipaddress,
-                    }),
-                });
-
-                if (sendResponse.ok) {
-                    response = await fetch(`${BACKEND_URL}/Customer/General/VerifySignInPhoneOtp`, {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json', 'x-user': 'customer' },
-                        body: JSON.stringify(verifyPayload),
-                    });
-                    try {
-                        data = await response.json();
-                    } catch {
-                        data = null;
-                    }
-                } else {
-                    try {
-                        data = await sendResponse.json();
-                    } catch {
-                        data = null;
-                    }
-                }
-            }
-
-            if (response.ok && data) {
-                await completeSignInSuccess(data, fcmToken);
-            } else {
-                setIsDemoFilled(false);
-                const msg =
-                    otpVerifyErrors[data?.message] ||
-                    phoneSendErrors[data?.message] ||
-                    data?.message ||
-                    getTranslation('somethingWentWrong');
-                showToast('error', getTranslation('loginfailed'), msg);
-            }
-        } catch {
-            setIsDemoFilled(false);
-            showToast('error', getTranslation('error'), getTranslation('somethingWentWrong'));
-        } finally {
-            setDemoLoading(false);
-        }
-    };
-
     const handleLanguagePress = () => navigation.navigate('Language');
 
     const handleAction = isOtpSent ? handleVerifyOtp : handleSendOtp;
-    const isBusy = loading || demoLoading;
-    const actionDisabled = isBusy || (isOtpSent ? otp.trim().length !== OTP_LENGTH : mobileNumber.trim() === "");
+    const actionDisabled = loading || (isOtpSent ? otp.trim().length !== OTP_LENGTH : mobileNumber.trim() === "");
 
     return (
         <SafeAreaView style={styles.safeArea}>
@@ -654,16 +538,11 @@ const SignIn = () => {
                                         !!mobileNumberError && styles.phoneInputWrapperError,
                                     ]}>
                                         <PhoneInput
-                                            key={phoneInputKey}
                                             ref={phoneInput}
                                             defaultCode={countryCode}
-                                            defaultValue={nationalNumber}
                                             onChangeFormattedText={(text) => {
                                                 setMobileNumber(text);
                                                 if (mobileNumberError) setMobileNumberError('');
-                                                if (isDemoFilled && text !== DEMO_USER.rawPhone && text !== DEMO_USER.phone) {
-                                                    setIsDemoFilled(false);
-                                                }
                                             }}
                                             onChangeCountry={(country) => {
                                                 setCountryCode(country.cca2);
@@ -731,77 +610,6 @@ const SignIn = () => {
                                     )}
                                 </LinearGradient>
                             </TouchableOpacity>
-
-                            {IS_DEMO_ENABLED && !isOtpSent && (
-                                <>
-                                    {/* OR Divider */}
-                                    <View style={styles.demoDividerRow}>
-                                        <View style={styles.demoDividerLine} />
-                                        <View style={styles.demoDividerBadge}>
-                                            <Text style={styles.demoDividerText}>
-                                                {getTranslation("or")}
-                                            </Text>
-                                        </View>
-                                        <View style={styles.demoDividerLine} />
-                                    </View>
-
-                                    {/* Demo User Card Button */}
-                                    <TouchableOpacity
-                                        activeOpacity={0.8}
-                                        onPress={handleDemoLogin}
-                                        disabled={isBusy}
-                                        style={[
-                                            styles.demoUserCard,
-                                            isDemoFilled && styles.demoUserCardActive,
-                                        ]}
-                                    >
-                                        <View style={styles.demoUserLeft}>
-                                            <LinearGradient
-                                                colors={isDemoFilled ? ['#6200EA', '#4B00B5'] : ['#EDE5FF', '#E2D4FF']}
-                                                start={{ x: 0, y: 0 }}
-                                                end={{ x: 1, y: 1 }}
-                                                style={styles.demoUserIconBadge}
-                                            >
-                                                <Feather
-                                                    name="user"
-                                                    size={18}
-                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4B00B5')}
-                                                />
-                                            </LinearGradient>
-                                            <View style={styles.demoUserDetails}>
-                                                <View style={styles.demoUserHeaderRow}>
-                                                    <Text style={styles.demoUserTitle}>
-                                                        {getTranslation("demouser")}
-                                                    </Text>
-                                                    <View style={styles.demoBadgePill}>
-                                                        <Text style={styles.demoBadgePillText}>{getTranslation("login")}</Text>
-                                                    </View>
-                                                </View>
-                                                <Text style={styles.demoUserSubtitle}>
-                                                    {DEMO_USER.flag} {DEMO_USER.phone} • {DEMO_USER.name}
-                                                </Text>
-                                            </View>
-                                        </View>
-                                        <View style={[
-                                            styles.demoUserArrowCircle,
-                                            isDemoFilled && styles.demoUserArrowCircleActive,
-                                        ]}>
-                                            {demoLoading ? (
-                                                <ActivityIndicator
-                                                    size="small"
-                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4B00B5')}
-                                                />
-                                            ) : (
-                                                <Feather
-                                                    name={isDemoFilled ? "check" : "arrow-right"}
-                                                    size={14}
-                                                    color={isDemoFilled ? '#FFFFFF' : (theme.colors.primaryDark || '#4B00B5')}
-                                                />
-                                            )}
-                                        </View>
-                                    </TouchableOpacity>
-                                </>
-                            )}
                         </View>
                     </View>
                 </ScrollView>
@@ -1188,113 +996,6 @@ const styles = StyleSheet.create({
     },
     buttonArrowIcon: {
         marginLeft: 8,
-    },
-    demoDividerRow: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginVertical: 18,
-    },
-    demoDividerLine: {
-        flex: 1,
-        height: 1,
-        backgroundColor: '#E2E4EB',
-    },
-    demoDividerBadge: {
-        paddingHorizontal: 12,
-        paddingVertical: 2,
-    },
-    demoDividerText: {
-        fontSize: 12,
-        fontWeight: theme.fontWeights.semibold,
-        color: theme.colors.textTertiary || '#696477',
-        fontFamily: theme.fontFamily.default,
-        textTransform: 'uppercase',
-        letterSpacing: 0.8,
-    },
-    demoUserCard: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        backgroundColor: '#F5F6FA',
-        borderRadius: 14,
-        paddingVertical: 12,
-        paddingHorizontal: 14,
-        borderWidth: 1.5,
-        borderColor: '#E2E4EB',
-        shadowColor: '#100B29',
-        shadowOffset: { width: 0, height: 2 },
-        shadowOpacity: 0.04,
-        shadowRadius: 6,
-        elevation: 1,
-    },
-    demoUserCardActive: {
-        backgroundColor: '#EDE5FF',
-        borderColor: theme.colors.primaryDark || '#4B00B5',
-        shadowOpacity: 0.1,
-        elevation: 2,
-    },
-    demoUserLeft: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        flex: 1,
-        marginRight: 10,
-    },
-    demoUserIconBadge: {
-        width: 38,
-        height: 38,
-        borderRadius: 12,
-        justifyContent: 'center',
-        alignItems: 'center',
-        marginRight: 12,
-    },
-    demoUserDetails: {
-        flex: 1,
-    },
-    demoUserHeaderRow: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        marginBottom: 2,
-    },
-    demoUserTitle: {
-        fontSize: 14,
-        fontWeight: theme.fontWeights.bold,
-        color: '#100B29',
-        fontFamily: theme.fontFamily.default,
-        letterSpacing: -0.2,
-    },
-    demoBadgePill: {
-        marginLeft: 8,
-        backgroundColor: '#EDE5FF',
-        paddingHorizontal: 7,
-        paddingVertical: 2,
-        borderRadius: 10,
-        borderWidth: 1,
-        borderColor: '#C8B6FF',
-    },
-    demoBadgePillText: {
-        fontSize: 10,
-        fontWeight: theme.fontWeights.bold,
-        color: theme.colors.primaryDark || '#4B00B5',
-        fontFamily: theme.fontFamily.default,
-        letterSpacing: 0.3,
-        textTransform: 'uppercase',
-    },
-    demoUserSubtitle: {
-        fontSize: 12,
-        color: theme.colors.textSecondary || '#696477',
-        fontFamily: theme.fontFamily.default,
-        marginTop: 1,
-    },
-    demoUserArrowCircle: {
-        width: 28,
-        height: 28,
-        borderRadius: 14,
-        backgroundColor: '#EDE5FF',
-        justifyContent: 'center',
-        alignItems: 'center',
-    },
-    demoUserArrowCircleActive: {
-        backgroundColor: theme.colors.primaryDark || '#4B00B5',
     },
 });
 
