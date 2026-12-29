@@ -50,15 +50,17 @@
         }
       },
       "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
         "android.permission.READ_MEDIA_IMAGES",
-        "android.permission.READ_MEDIA_VIDEO"
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
       ],
       "package": "com.wesoft.app360",
       "googleServicesFile": "./google-services.json",
       "label": "WeSoft 360",
       "permissions": [
-        "android.permission.CAMERA",
-        "android.permission.RECORD_AUDIO"
+        "android.permission.CAMERA"
       ]
     },
     "extra": {
@@ -67,16 +69,13 @@
         "projectId": "4f3a71a2-d90c-4dea-87d8-a77cccf8f374"
       }
     },
-    "permissions": [
-      "camera",
-      "mediaLibrary"
-    ],
     "plugins": [
       "@react-native-community/datetimepicker",
       [
         "expo-camera",
         {
-          "cameraPermission": "Allow WeSoft 360 to access your camera to scan table QR codes."
+          "cameraPermission": "Allow WeSoft 360 to access your camera to scan table QR codes.",
+          "recordAudioAndroid": false
         }
       ],
       [
