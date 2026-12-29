@@ -50,7 +50,7 @@ const SignIn = () => {
     const { getTranslation, currentLocale } = useTranslation();
     const [mobileNumber, setMobileNumber] = useState('');
     const [mobileNumberError, setMobileNumberError] = useState('');
-    const [countryCode, setCountryCode] = useState('IN');
+    const [countryCode, setCountryCode] = useState('AZ');
     const [isOtpSent, setIsOtpSent] = useState(false);
     const [otp, setOtp] = useState('');
     const [otpError, setOtpError] = useState('');

@@ -41,7 +41,7 @@ const EditProfile = () => {
     const [lastName, setLastName] = useState("");
     const [email, setEmail] = useState("");
     const [mobileNumber, setMobileNumber] = useState("");
-    const [selectedCountryCode, setSelectedCountryCode] = useState("IN");
+    const [selectedCountryCode, setSelectedCountryCode] = useState("AZ");
     const [profileImage, setProfileImage] = useState("");
     const [pickedImageMimeType, setPickedImageMimeType] = useState(null);
     const [isLoading, setIsLoading] = useState(true);
@@ -237,12 +237,12 @@ const EditProfile = () => {
                     setSavedBirthday(loadedBday);
 
                     let formattedNumber = data.phone || "";
-                    let countryCode = "IN";
+                    let countryCode = "AZ";
                     if (formattedNumber) {
                         const phoneNumber = parsePhoneNumberFromString(formattedNumber);
                         if (phoneNumber) {
                             formattedNumber = phoneNumber.nationalNumber;
-                            countryCode = phoneNumber.country || "IN";
+                            countryCode = phoneNumber.country || "AZ";
                         }
                     }
                     setMobileNumber(formattedNumber);
