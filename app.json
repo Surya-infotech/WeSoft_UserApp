@@ -62,7 +62,7 @@
       ]
     },
     "extra": {
-      "BACKEND_URL": "http://192.168.31.86:8081",
+      "BACKEND_URL": "https://backend.wesoft.az",
       "eas": {
         "projectId": "4f3a71a2-d90c-4dea-87d8-a77cccf8f374"
       }
