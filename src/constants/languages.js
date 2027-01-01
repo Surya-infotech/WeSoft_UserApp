@@ -1,6 +1,7 @@
 const LANGUAGES = [
     { code: 'en', name: 'English', flag: '🇺🇸' },
     { code: 'ar', name: 'Arabic', flag: '🇸🇦' },
+    { code: 'az', name: 'Azerbaijani', flag: '🇦🇿' },
     { code: 'zh-CN', name: 'Chinese (S)', flag: '🇨🇳' },
     { code: 'zh-TW', name: 'Chinese (T)', flag: '🇹🇼' },
     { code: 'es', name: 'Spanish', flag: '🇪🇸' },

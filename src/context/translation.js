@@ -12,6 +12,7 @@ import pt from '../Translations/Portuguese';
 import ptBR from '../Translations/PortugueseBrazil';
 import pl from '../Translations/Polish';
 import ar from '../Translations/Arabic';
+import az from '../Translations/Azerbaijani';
 import zhCN from '../Translations/ChineseSimplified';
 import zhTW from '../Translations/ChineseTraditional';
 import fa from '../Translations/Farsi';
@@ -32,6 +33,7 @@ const translations = {
     'pt-BR': ptBR,
     pl,
     ar,
+    az,
     'zh-CN': zhCN,
     'zh-TW': zhTW,
     fa,
